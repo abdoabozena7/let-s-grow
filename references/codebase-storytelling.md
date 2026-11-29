@@ -39,6 +39,10 @@ Reconnect each goal to the map. After the learner has the conceptual model, prov
 
 NASS v9 is the default rendering target. Read nass-visual-reader.md. Use groups when showing membership, vectors when geometry matters, graph for actual undirected edges, transform for changing state, timeline for time order, flow for directed responsibility/sequence, bars/chart for quantitative comparisons, and detail for optional technical notes. A visual must answer a real question faster than prose; short labels, no duplication, no arbitrary visual count. If a concept isn't accurately drawable in supported types, use a precise example, not a fake plot. Native exam interactions remain available when explicitly requested outside NASS. Do not switch formats because Copilot cannot render.
 
-## 5. Quality check
+## 5. Cognitive-load review before sending
+
+Use the mandatory gate in SKILL.md. First choose the learning outcome, then remove or defer everything that does not help reach it. Check the explanation as a reader who has not seen the source: can they identify the input, see the useful result, understand the reason for the major responsibilities and follow one small example to its outcome? They should not need to mentally simulate a large dataset, remember remote definitions or read a diagram as another paragraph. Re-show local state, use meaningful names, and choose the visual that makes the relation immediately visible. Close the idea before moving on. A request for depth increases the quality of the current causal explanation; it does not automatically increase the number of concepts covered. Do not add a compulsory appendix full of deferred material.
+
+## 6. Quality check
 
 Could the reader retell the goal, desired output, core responsibilities and current decision without memorizing implementation details? Is the first view complete at its intended level? Is the explanation natural Egyptian Arabic with verified terminology, accurate examples and causal handoffs? Is the optional detail genuinely optional, not hidden essential content? Did we preserve read-only and evidence boundaries? If the answer is a long report with diagrams attached, restructure it.

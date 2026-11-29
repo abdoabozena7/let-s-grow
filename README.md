@@ -20,7 +20,7 @@ Recommended personal installation path: `%USERPROFILE%\.copilot\skills\study-my-
 
 ### First-Encounter Story Mode (new)
 
-When the reader is new to a feature or says `مش فاهم`, the skill now **starts over with a single everyday item** and a tiny actual/schema-grounded data example. It follows that item through the workflow, uses a visible before/after for every decision, and teaches terms only when the story needs them. Recurring run times are distinguished from individual record eligibility with a simple calendar story. Real database samples are used only when authorized read-only access is actually available; otherwise values are explicitly fictional.
+For a new feature, show a recognizable input and useful output before mechanics. If the reader says `مش فاهم`, repair the specific missing mental picture instead of restarting or expanding the whole feature unless necessary. Use a tiny example and local before/after states for consequential decisions at the current learning level. Real data is used only with authorized read-only access; illustrative values are labeled.
 
 ## 📥 Use in another ChatGPT account
 
@@ -70,7 +70,7 @@ MIT-style sharing is not presumed; please respect the repository owner's preferr
 
 ### Design-reconstruction teaching
 
-Codebase Story Mode now builds the design problem and meaningful alternatives before revealing each verified implementation choice. It distinguishes plausible engineering rationale from documented intent and exact configured values, throughout the running example rather than only in an introduction. This is mandatory by default, not an optional mode or a forced quiz. Exam Study Mode is unchanged.
+Codebase Story Mode builds the design problem before revealing the major choices that matter to the current learning goal. It distinguishes plausible rationale from documented intent and defers implementation details until useful. The cognitive-load gate checks early payoff, local examples, purposeful visuals and meaningful closure. Exam Study Mode is unchanged.
 
 ### Mental-model visuals with NASS v9
 

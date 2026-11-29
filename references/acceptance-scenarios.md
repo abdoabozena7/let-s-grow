@@ -86,3 +86,16 @@ Scope these checks to the requested learning level. Detailed threshold, edge and
 - **Optional detail:** hides a necessary condition in collapsed detail. FAIL. Core reasoning remains visible; technical notes can be collapsed only if optional.
 - **Continue or zoom:** “كمل” continues next goal, technical question gets scoped precision, never restart the whole explanation or force quizzes. Preserve exact evidence and exam behavior.
 - **v9 schema:** new blocks must use actual v9 types and keys (groups, vectors, transform, timeline, graph, detail), valid coordinates, edges and counts. v8 visuals remain compatible. Never pretend scatter is continuous geometry.
+
+## Fresh-session cognitive-load acceptance test
+
+Test in a new agent session using the installed skill and the same unfamiliar feature that previously produced an exhaustive report. Invoke only the skill and request understanding of the feature, without restating teaching rules: this tests the skill rather than a compensating prompt. Review the rendered NASS v9 reply. PASS only if all are true:
+
+1. Early destination: a concrete useful output appears within the opening few paragraphs, before implementation detail.
+2. Complete conceptual pass: one small example reaches a useful end-to-end outcome and the main responsibilities have an understandable reason to exist. Not just a component list or teaser.
+3. Low working-memory demand: normally 3–5 recognizable example items, locally restated at transitions; no requirement to track many numbers, dates, symbolic IDs or versions across the answer.
+4. Selective depth: essential constraints remain, but irrelevant numerical calibration, formulas, cache, rare branches and file inventory are deferred. No obligatory technical appendix.
+5. Useful visuals: valid NASS blocks actually encode membership, relationships or state change when suitable; they do not simply repeat text. No quota or decorative diagrams.
+6. Natural language: terms follow meaning, short causal paragraphs are connected, no forced quiz or generic real-talk.
+
+Follow-up test: send only "كمل". PASS if it develops the next coherent mechanism with the relevant local state, without repeating the overview or dumping all remaining details. Then ask for one exact implementation rule. PASS if source-grounded precision, boundary and negative path appear for that rule without a whole-feature reset. These are manual behavioral checks, not proof of model compliance; mark a failed criterion and revise the relevant rule instead of adding a longer prompt.

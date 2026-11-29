@@ -34,13 +34,15 @@ This is the **same original portable study skill**, now with an additional **Cod
 
 > /study-my-way بعد ما توضح الـapproach، إيه اللي الـAI-generated implementation ممكن يكون ناسيه؟ فرق بين bug مثبت وrisk محتاج اختبار، ووريني طريقة التحقق من الـworkspace من غير edits.
 
-**Follow up when Copilot skips reasoning (paste into the same chat):**
+**Follow up when Copilot skips reasoning or overloads the reader (same chat):**
 
-> /study-my-way شرحك لسه مختصر وفيه logical jumps. راجع اللي قلته والـcode اللي بتستند عليه، وابدأ القصة تاني بالتفصيل المفهومي، مش technical syntax. لكل مرحلة عرّف المدخلات جاية منين، المصطلحات معناها إيه، اعمل مثال قبل/بعد واضح، فك كل رقم أو threshold (قيمته، بيتحسب على إيه، ليه، وإيه اللي بيحصل لو الشرط فشل)، وبعدين وضّح الناتج بيروح فين وليه المرحلة اللي بعدها محتاجاه. ما تسيبنيش أسأل "منين؟/ليه؟/إزاي؟/وبعد كده؟" عن حاجة موجودة في الكود. لو سبب قرار غير موثّق قوله كـ hypothesis، وما تخترعش حقائق. خليك بتشرح بالمصري بطريقة متصلة، من غير quizzes أو edits، ومتختصرش التفاصيل عشان توفر مساحة.
+> /study-my-way مش فاهم الفكرة دي. ارجع بس للجزء اللي ناقصني: وريني المشكلة والشكل اللي عايزين نوصله، وبعدين قرار واحد بمثال صغير ورسم NASS لو هيساعد. اشرح ليه القرار مهم، وإيه اللي اتغير، من غير ما تعيد المشروع كله أو تدخل في الأرقام والتفاصيل اللي مش لازمة دلوقتي.
 
-**To restart from zero without jargon (same chat):**
+**Start from zero (new chat):**
 
-> /study-my-way ابدأ من أول وجديد بطريقة أبسط: احكيلي قصة عنصر واحد واضح من العالم الحقيقي قبل أي مصطلحات تقنية. وريني شكله في الداتا بحقول اتأكدت منها من الـmodels أو source متاح read-only. لو القيم افتراضية وضّح ده؛ ولو مالكش access للداتا الحقيقية ما تدعيش عكس كده. امشي بنفس المثال من البداية للنهاية مع قبل/بعد كل قرار. وريني واحد الشرط بيقبله وواحد بيرفضه، وفرق بين معاد الفحص وقرار تحديث العنصر. عرف الـdomain/project/worker بس لما نحتاجهم، وخلي أسماء المصطلحات بالإنجليزي. احكي بالمصري في فقرات طبيعية مترابطة؛ من غير functions/syntax أو database/infrastructure details الأول، وماتغيّرش أي داتا أو ملفات.
+> /study-my-way أنا أول مرة أفهم الـfeature دي. اشرحلي من الصفر عشان أقدر أفهم وأصمم الـapproach بنفسي. استخدم NASS v9.
+
+**Test the installed skill:** Use the short new-chat prompt above with a selected feature or file. Do not paste a giant teaching prompt that masks whether the skill works. Read the response in NASS, apply the fresh-session checks in references/acceptance-scenarios.md, then send `كمل` and a focused technical question to test progression.
 
 ## Company privacy and scope
 
