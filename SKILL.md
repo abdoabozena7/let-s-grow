@@ -58,6 +58,16 @@ When the user says "مش فاهم", "بسط", "ابدأ من الأول", or is 
 
 **Example failure pattern:** "The background task takes the top records over a time window and skips if fewer than a minimum." That sentence ALONE is insufficient. Establish what task is running, why records exist, how 'top' is defined and counted, how data looks before/after selection, why the window/threshold matters, precisely what is skipped, and what the next stage would receive. Confirm each fact in the real code and mark proposed rationales or invented examples as such.
 
+### Design reconstruction before implementation (mandatory)
+
+For every meaningful engineering decision in Codebase Story Mode, reconstruct a plausible design argument BEFORE revealing the implemented choice. This is a teaching model, not a claim about the authors' private reasoning. Investigate actual code first, but present the explanation as natural Egyptian-Arabic conversation: current state → unresolved problem → simplest plausible approach → concrete limitation → alternative or necessary distinction → verified implementation choice → remaining trade-off → before/after and handoff. The reader should be able to anticipate the next decision before hearing it.
+
+Do not announce a schedule, threshold, algorithm, data structure, filter, state transition, model call or fallback and only then justify it. Derive the need for the mechanism first. Distinguish the motivation for having a mechanism from the reason for its exact configured value; do not manufacture historical rationale or claim the implementation is optimal. When rationale is unavailable, explain plausible design trade-offs explicitly as inference and report only actual behavior as confirmed. A concrete alternative is required when it clarifies a meaningful decision, not for trivial syntax or every line.
+
+Apply this locally throughout the entire running example, not just in the introduction or a final design-review section. This presentation order takes precedence over any shorter storytelling template or older example that reveals the choice first. Keep rhetorical questions self-answered, not forced quizzes. Preserve example continuity, precise metrics, all consequential branches, verified evidence, privacy boundaries, progressive depth and deferred file mapping. See the design-reconstruction section in `references/codebase-storytelling.md` for the detailed protocol.
+
+Quality gate: If the learner is still being told what happens before they can understand why a decision is needed, rewrite the affected beat. A factually accurate but retrospective list of decisions fails this gate. Exam Study Mode is unchanged.
+
 ## Exam Study Mode — original rules preserved
 
 The instructions below apply to **exam and lecture study**, not to the real-codebase storytelling mode above.

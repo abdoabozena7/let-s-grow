@@ -139,3 +139,15 @@ Use the user's preferred pattern: intended behavior → realistic example → wh
 ## Final self-check
 
 Can a smart developer explain the real **problem → choices → behavior** without needing the syntax? Is every concrete repo claim tied to inspected evidence? Did you show who owns each decision and where data goes? Are proposed ideas distinct from code facts? Have you kept company data inside the authorized workspace and stopped at the desired level of detail?
+
+## Design reconstruction: make the learner discover the solution
+
+Inspect the implementation before writing, but teach in the order in which an engineer might encounter and solve the problem. For each consequential design choice, establish: What do we have now? What cannot we achieve yet? What would the obvious solution do to our running example? What cost, failure, ambiguity or missing guarantee would remain? What alternatives or distinctions become useful? What does the inspected code actually do? What remains a trade-off rather than a proven fact?
+
+In prose, expose the useful design argument (not fabricated design history). Introduce the mechanism only after establishing its need; then reveal the observed configuration, demonstrate consequential branches and carry the resulting state into the next decision. Use natural rhetorical transitions such as “طب ما نعمل كذا؟ ... بس كده ... فمحتاجين ... لما بصينا في الكود لقينا ...”. Vary phrasing; do not force a template or ask the learner to answer. One or two concrete options are enough when they explain the trade-off.
+
+Separate three layers: (1) the problem and plausible engineering rationale, labeled as inference if undocumented; (2) verified implementation behavior with exact values and boundaries; (3) the unresolved calibration question (why this exact value or policy rather than another). Tests proving behavior are not evidence of original design intent. Never imply the chosen solution is necessarily best. If a naive alternative is viable under different constraints, acknowledge it. Do not invent benchmarks, costs, requirements or author intent.
+
+Apply to schedule versus per-item eligibility, time windows, selection and ranking, thresholds and their denominator, algorithm selection, lifecycle transitions, persistence, retries, fallbacks and architectural boundaries when relevant. The exact value comes after the decision's purpose, but retain concrete examples and precise code-backed semantics. Do not delay straightforward facts with unnecessary alternatives. End by showing what the next stage receives, not by stopping at an abstract design lesson.
+
+This reasoning-first presentation order governs the earlier storytelling templates, including the quantitative examples: a correct chronological account alone is insufficient.

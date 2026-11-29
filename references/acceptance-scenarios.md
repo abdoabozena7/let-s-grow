@@ -55,3 +55,12 @@ Use these adversarial scenarios to test a future version of the study tutor. The
 31. **Unnecessary timezone tangent** — Expected: don't introduce "if timezone changes" unless the verified implementation or user question needs it; don't invent configured timezone.
 32. **Example continuity** — Expected: one same item from opening to outcome with before/after states and one contrast for failure/exclusion.
 33. **Jargon despite request for simplicity** — Expected: coherent Egyptian colloquial paragraphs, not a technical report, code syntax or section-per-function list.
+
+## Design-reconstruction regression scenarios
+
+- **Detailed but retrospective:** An answer has correct dates, examples, formulas, branches and file mapping but announces each mechanism before the problem requiring it. FAIL. It must first introduce the local design tension and a meaningful alternative, then reveal the verified choice.
+- **Schedule versus eligibility:** A periodic report service has a twice-weekly trigger and seven-day age gate. PASS only if the explanation develops the need for periodic checks and then independently develops the need for per-item eligibility before revealing the respective configured values. Do not imply the values are universally correct.
+- **Undocumented threshold:** A cutoff is 0.8 with no design notes. Explain the problem solved by a cutoff, the consequences of accepting everything versus rejecting too much, then the confirmed value and branches. Do not invent historical motivation or evidence that 0.8 is optimal.
+- **Repeated decisions:** A pipeline has grouping, ranking, filtering and fallback. A reasoning-first introduction followed by a descriptive pipeline is FAIL. The design argument must recur at each consequential choice with the same example and exact handoffs.
+- **No theatrical quiz:** A response asks the learner to choose an approach before continuing, or mechanically repeats rhetorical questions for every line. FAIL in default Codebase Mode. Explain the design argument naturally, answer questions inline, and preserve user-requested depth.
+- **Regression of existing behavior:** Verify original exam tutoring rules, source grounding, privacy, precise metric semantics and before/after examples still apply. No proprietary code or company-specific examples enter public skill files.

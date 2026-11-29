@@ -67,3 +67,7 @@ When the reader is new to a feature or says `مش فاهم`, the skill now **sta
 This repository contains the actual tutor instructions, independent of any one ChatGPT account's memory. Sharing a repository URL does not automatically install a native Skill in someone else's account; the account must have suitable skill functionality or read the instructions manually. Changes to this repository do not automatically update a previously uploaded ZIP.
 
 MIT-style sharing is not presumed; please respect the repository owner's preferred licensing terms.
+
+### Design-reconstruction teaching
+
+Codebase Story Mode now builds the design problem and meaningful alternatives before revealing each verified implementation choice. It distinguishes plausible engineering rationale from documented intent and exact configured values, throughout the running example rather than only in an introduction. This is mandatory by default, not an optional mode or a forced quiz. Exam Study Mode is unchanged.

@@ -88,3 +88,13 @@ The user points to a statement like "The classifier normalizes inputs before inf
 
 If user asks for the shape of the stored dataset, code presence alone is insufficient. PASS: inspect accessible authorized read-only data tools and show safe genuine sample only when access exists; else inspect schema/fixtures and show verified keys with invented clearly labeled values. FAIL: "I opened the database" after reading an SDK class or repository method.
 
+
+## Design reconstruction example (fictional generic service)
+
+Assume inspected code in a fictional report service confirms two scheduled checks per week and a separate minimum report age of seven days. The design motivations below are illustrative, not documented facts.
+
+FAIL: “The system checks twice weekly and refreshes reports older than seven days.” Even adding an age calculation and a final rationale does not show how the two decisions arise.
+
+PASS: “إحنا عملنا تقرير للمتجر، بس الداتا بتتغير. طب نعيد بناء التقرير مع كل عملية جديدة؟ ينفع لو محتاجين تحديث لحظي، بس ممكن نكرر شغل كتير. فممكن بدل كده نعمل فحص دوري؛ يوميًا أو أسبوعيًا مثلًا. الكود في المثال اختار فرصتين للفحص في الأسبوع. بس لو متجر اتحدث من يومين، هل كل فرصة فحص معناها نعيد بناء تقريره؟ لأ، ممكن نفصل بين ميعاد الفحص وعمر تقرير المتجر. الكود هنا اشترط مرور سبعة أيام. لو عمر التقرير خمسة أيام هيتساب؛ لو ثمانية أيام هيدخل، مع افتراض تحقق باقي الشروط. ليه سبعة تحديدًا مش خمسة؟ ده محتاج دليل على قرار المعايرة، مش مجرد وجود الرقم في الكود. كده المرحلة الجاية هتاخد المتاجر المؤهلة بس.”
+
+The example demonstrates a design argument, not an account of what the actual authors thought. Use real code to resolve equality boundaries and preserve the same record throughout.
