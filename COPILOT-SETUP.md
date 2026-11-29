@@ -56,3 +56,5 @@ The skill is generic and does not grant new access. Copilot can only see files a
 For codebase explanations, use Mental Model First (complete conceptual overview before technical zooms) and the [NASS v10 authoring contract](references/nass-visual-reader.md). Update your personal installed skill files and reopen the agent session if discovery is cached. No company repo change is required.
 
 Use the v10 reader for the new lesson and roadmap blocks. Evaluate editorial hierarchy as well as understanding: meaningful headings, short connected paragraphs, local diagrams, and no dense or decorative cards.
+
+For a new feature, the short test prompt should produce English engineering terminology in Egyptian-Arabic prose, an early mental model, and actual worked mechanisms (Input, operation, Output and defining rules). Judge both comprehension and information preservation, not only response length or presentation. NASS v10 remains compatible.

@@ -79,3 +79,7 @@ Codebase explanations teach the purpose and concrete shape of each important con
 NASS v9 adds groups, equal-scale 2D vectors, step-through transformations, timelines, undirected graphs and collapsed optional detail. Choose visuals for comprehension, not quantity. All v8 types remain compatible.
 
 NASS v10 adds a clearer heading/body hierarchy, narrower reading measure, and native `lesson` (definition/question/takeaway) and `roadmap` blocks. The skill now requires semantic Markdown hierarchy for substantial explanations, short connected paragraphs, selective emphasis, and purposeful visuals without losing local reasoning depth. All previous visual formats remain compatible.
+
+### English-first terminology and layered mechanism depth
+
+Codebase Mode keeps canonical English engineering terms in Egyptian-Arabic explanations and visuals. A from-scratch or design-oriented request moves from the mental model to concrete mechanism teaching: Input, operation, Output, consequential rules and handoff. Optional implementation notes use existing NASS v10 detail blocks; remaining substantial mechanisms stay in a compact coverage map for continuation. No arbitrary word limit or summary-only response.

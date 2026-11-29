@@ -190,3 +190,35 @@ Show a small concrete groups visual and explain the representation before naming
 ```
 
 Then develop one local mechanism with its own question heading, connected prose and the appropriate actual visual. Do not introduce every algorithm in the roadmap. A takeaway block is optional at a meaningful closure. Avoid duplicating prose inside the blocks. Use verified code evidence and label examples fictional.
+
+## Layered depth and English terminology — worked generic mechanism
+
+Fictional support-message grouping system; assume inspection confirms an extraction step followed by a refinement step. The examples are hypothetical, not actual model responses or an actual storage schema. Do not copy this behavior into an unrelated system.
+
+**FAIL:** "نختار الاستعلامات ونطلع المواضيع وبعدين ننقّيها." This neither preserves the English engineering vocabulary nor shows how the process works. Also FAIL: a paragraph listing Extraction, Refinement, Embedding and Classification without teaching their data flow.
+
+**PASS (local mechanism):** بعد ما اختارنا النصوص اللي هنعرضها على الموديل، معانا Input شكله كده:
+
+```nass-viz
+{"type":"groups","title":"Input — fictional support Queries","groups":[{"label":"Selected Queries","items":["track my order","where is my parcel","return an item","return deadline"]}]}
+```
+
+إحنا محتاجين نطلع اسم مفهوم لكل احتياج وأمثلة توضّح معناه. عشان كده ندي الـLLM النصوص ونطلب منه يقترح مجموعات حسب المعنى. دي مرحلة Topic Extraction. تخيل إن الرد الأول طلع بالشكل ده:
+
+```nass-viz
+{"type":"groups","title":"Topic Extraction — possible Output","groups":[{"label":"Order Tracking","items":["track my order"]},{"label":"Parcel Tracking","items":["where is my parcel"]},{"label":"Returns","items":["return an item","return deadline"]}]}
+```
+
+بص على أول مجموعتين. الاتنين بيتكلموا عن تتبع الطلب، فلو نشرناهم منفصلين ممكن نفس الاحتياج يتقسم على اسمين. محتاجين خطوة تراجع المجموعة كاملة، مش كل Query لوحدها. نسميها Topic Refinement. في النظام الافتراضي، Input بتاعها هو الاقتراحات بالأسماء والأمثلة. ممكن تدمج الاقتراحات المتشابهة وتحافظ على اللي مختلف:
+
+```nass-viz
+{"type":"transform","title":"Topic Refinement — illustrative change","frames":[{"label":"Before Refinement","items":[{"label":"Order Tracking","value":"track my order"},{"label":"Parcel Tracking","value":"where is my parcel"},{"label":"Returns","value":"return an item; return deadline"}]},{"label":"After Refinement","items":[{"label":"Delivery Tracking","value":"track my order; where is my parcel","status":"changed"},{"label":"Returns","value":"return an item; return deadline","status":"kept"}]}]}
+```
+
+كده الـOutput بقى تعريفين قابلين للاستخدام، بدل تلاتة منهم اتنين متداخلين. في الكود الحقيقي، وضّح المدخلات وشكل الرد والتحقق من الرد الفاضي أو الفاشل لو السلوك ده مؤثر في المسار الحالي. المرحلة اللي بعدها محتاجة تستخدم التعريفات دي عشان تحدد مكان Query جديدة. لسه ما شرحناش آلية Classification؛ دي وحدة تعليمية منفصلة هنكملها بدل ما نحشرها في فقرة Refinement.
+
+```nass-viz
+{"type":"detail","title":"Implementation notes — optional","text":"In a real system, inspect the actual response schema, validation and model configuration. This fictional example does not assert a particular provider, limit or exact response fields."}
+```
+
+In a real answer, optional detail must contain useful verified facts, not a generic instruction to inspect code. This note merely marks the fictional example's limits. Preserve all requested substantive mechanisms with a small coverage map, not an exhaustive report or a promise of future work without user continuation.

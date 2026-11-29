@@ -14,6 +14,12 @@ Use one standalone Markdown H1 for substantial replies, H2 for main learning que
 
 Use native editorial blocks only when they make a meaningful definition, question, conclusion or responsibility map easier to scan. The text is plain text, not Markdown or HTML. No visual quota, do not duplicate prose, keep essential reasoning visible.
 
+## English labels and layered mechanism visuals
+
+Use the canonical English technical term after explaining its meaning in Egyptian Arabic. Preserve it across visual labels, headings and prose. Narrative and explanatory detail can remain Arabic. For a selected mechanism, use small concrete Input/Output groups, transform frames, flow or actual quantitative/geometry blocks as appropriate; show intermediate representations when they carry the reasoning. Do not reserve all visuals for the introduction or final summary.
+
+Use the existing detail block for local optional, source-grounded implementation notes (plain text only, no nested Markdown or nass-viz). Keep the mechanism's key inputs, operations, governing conditions, output and handoff visible in the main reading path. The reader has no native three-level tabs; implement layered depth with semantic headings, regular visuals and optional detail blocks, not invented types. Retain larger deferred mechanisms in a compact coverage map using ordinary Markdown or a supported roadmap when suitable.
+
 ## Output transport — independent of chat capabilities
 
 Emit the literal opening fence ` ```nass-viz ` (three backticks immediately followed by nass-viz, without spaces), one valid JSON object, and a closing three-backtick fence on its own line. Do not wrap the whole reply in another fence; do not escape or strip these fences, change their language to json, or output a visual as a string. Use the full reply as ordinary Markdown with the visual blocks interleaved. Copying raw Markdown into NASS Focus mode renders these blocks. Copilot displaying a code block is expected and NOT a reason to replace it with ASCII, Mermaid, raw SVG, HTML, JavaScript, external images, or platform-specific interactive widgets. This overrides generic visual fallback instructions for NASS-targeted explanations. For explicitly requested native ChatGPT exam interaction outside NASS, preserve existing exam rules.

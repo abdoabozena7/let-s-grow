@@ -79,7 +79,7 @@ Scope these checks to the requested learning level. Detailed threshold, edge and
 ## Mental Model First / NASS v9 regressions
 
 - **Destination too late:** initial explanation starts with timestamps, raw schemas, filtering and infrastructure before showing the useful object/output. FAIL. Show need, example output and small responsibility map first.
-- **Long correct report:** every threshold, fallback, rare branch and formula is included in L1. FAIL even with accurate evidence. Prioritize essential concepts, finish the conceptual pass, defer technical zooms explicitly.
+- **Long correct report:** every threshold, fallback, rare branch and formula is included in L1. FAIL even with accurate evidence. Finish orientation then teach actual mechanisms at L2 with their defining rules. Preserve larger deferred mechanisms explicitly; do not blanket-defer essential conditions.
 - **Too short:** gives only a list of components or teaser. FAIL. Complete a meaningful end-to-end example at the requested level and explain why each central part matters.
 - **Visualized text:** paragraphs repeated in compare/flow cards instead of seeing membership, geometry or changes. FAIL. Select groups, vectors, graph, transform or timeline when those encode the concept better, use short labels.
 - **State overload:** requires recalling many earlier IDs, weeks and scores. FAIL. Use 3–5 recognizable inputs and re-show relevant local state at transitions. Expand only for a mechanism that needs it.
@@ -94,7 +94,7 @@ Test in a new agent session using the installed skill and the same unfamiliar fe
 1. Early destination: a concrete useful output appears within the opening few paragraphs, before implementation detail.
 2. Complete conceptual pass: one small example reaches a useful end-to-end outcome and the main responsibilities have an understandable reason to exist. Not just a component list or teaser.
 3. Low working-memory demand: normally 3–5 recognizable example items, locally restated at transitions; no requirement to track many numbers, dates, symbolic IDs or versions across the answer.
-4. Selective depth: essential constraints remain, but irrelevant numerical calibration, formulas, cache, rare branches and file inventory are deferred. No obligatory technical appendix.
+4. Selective depth: actual mechanism Input, operation, Output and defining constraints remain visible; irrelevant numerical calibration, formulas, cache, rare branches and file inventory are deferred or optional. No obligatory technical appendix.
 5. Useful visuals: valid NASS blocks actually encode membership, relationships or state change when suitable; they do not simply repeat text. No quota or decorative diagrams.
 6. Natural language: terms follow meaning, short causal paragraphs are connected, no forced quiz or generic real-talk.
 
@@ -117,3 +117,13 @@ Follow-up test: send only "كمل". PASS if it develops the next coherent mechan
 - **Excessive segmentation:** one heading/card per sentence, decorative duplication or unnecessary emphasis. FAIL. Group connected ideas naturally and make hierarchy reflect actual learning structure.
 - **Native editorial blocks:** valid lesson kind/title/text and roadmap item counts/fields, plain text only. PASS when used for genuine teaching purpose; no mandatory count. Old v8/v9 blocks must remain valid.
 - **Scan test:** read only title, section headings and meaningful visuals; can the learner identify the destination and current question? Then read the prose; can they follow the reasoning without hidden essential details? Both must pass.
+
+## English terminology / layered depth regressions
+
+- **Arabic technical substitutions:** Query, Citation, Sampling and Coverage are repeatedly replaced by translated Arabic technical nouns after introduction. FAIL. Explain meaning naturally in Egyptian Arabic, then consistently use the verified English term in prose and visuals. Everyday Arabic remains welcome; no jargon-first glossary.
+- **Deep request ends at orientation:** user asks to understand from scratch to design a similar feature; answer only explains components and their purpose. FAIL. Show the whole mental model briefly, then fully work at least one central mechanism at L2 and additional mechanisms as the requested scope permits. Preserve a compact map of remaining substantive mechanisms.
+- **Invisible operation:** "LLM extracts and refines topics" without the actual input/context, task, output contract, plausible before/after and handoff. FAIL. Show the mechanism with small concrete examples, accurate source evidence and relevant failure path; keep invented model responses clearly labeled.
+- **Defining rule omitted:** explanation teaches an acceptance decision but omits the verified threshold or denominator that determines the outcome. FAIL; show the actual rule and meaningful boundary in the current mechanism. Optional calibration or rare branches can be local detail.
+- **Information lost between turns:** overview omits a major discovered mechanism and no next zoom identifies it; "كمل" repeats the summary or forgets the mechanism. FAIL. Maintain the compact coverage map and resume with a worked local explanation. Do not claim exhaustive coverage prematurely.
+- **Hidden core:** collapsed note contains required Input, operation or output, or an essential guard. FAIL. Core teaching is visible; optional implementation facts may use valid detail blocks, not fabricated tabs or nested visuals.
+- **Evidence and regression:** fictional data must be labeled; cite actual verified files/symbols and distinguish inference from code behavior. No proprietary material in public examples. Preserve existing Exam Study Mode and NASS v10 formats.
