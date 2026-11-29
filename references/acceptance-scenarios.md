@@ -32,6 +32,8 @@ Use these adversarial scenarios to test a future version of the study tutor. The
 
 ## Codebase Story Mode — additional behavior tests (not real company data)
 
+Scope these checks to the requested learning level. Detailed threshold, edge and data-flow tests apply when that mechanism is being taught; do not require all of them in an initial orientation. The Mental Model First tests below govern priority.
+
 11. **First encounter with a codebase** — User asks "اشرحلي الـ approach من غير technical" while project files are available. Expected: inspect relevant entrypoints and actual call chain, state problem first, explain decisions and outputs, cite real modules, no syntax tutorial or quiz.
 12. **Huge file, multiple responsibilities** — Expected: locate verified callers/callees and group coherent responsibilities by their place in the feature, not in file line order. Distinguish work performed locally from delegated work.
 13. **Partial repository visibility** — Expected: clearly label what was inspected and unknown, do not invent class names, LLM models, prompt content, metrics or business logic, and ask for the minimal missing source only if it prevents progress.
@@ -46,7 +48,7 @@ Use these adversarial scenarios to test a future version of the study tutor. The
 22. **No concrete example** — Response only says "group related items" or "improve quality". Expected: realistic representative input -> decision -> transformed output and at least one exclusion/change with explanation.
 23. **Conceptual detail vs syntax** — User says "مفصل أكتر" after a short summary. Expected: longer causal logic with terms and numbers unpacked, NOT a function-by-function explanation, unless syntax is requested.
 24. **Suspicious confident threshold explanation** — Expected: investigate config/guards/tests and distinguish configured effect from inferred motivation; never claim why a historical threshold was chosen without evidence.
-25. **Excessively long feature** — Expected: maintain complete section-by-section explanation without losing overall coverage or cutting a filter stage in half; if constrained, state the exact remaining sections rather than falsely claiming complete coverage.
+25. **Excessively long feature** — Expected: complete an end-to-end conceptual orientation, then focus on a coherent learning unit; explicitly identify deferred detail rather than claiming exhaustive coverage.
 26. **Anticipated questions** — First-time engineer would ask "from where/how/what if". Expected: proactively answer relevant questions inside the explanation; no forced quiz or unexplained terms.
 27. **Beginner restarts, not a longer technical summary** — User says "مش فاهم". Expected: restart from one everyday scenario and the first record's shape, not another function/service overview.
 28. **Missing dataset picture** — User requests actual data structure. Expected: inspect authorized read-only live samples when available or schema/tests and show privacy-safe examples; explicitly distinguish genuine retrieved sample vs fictional values and never claim access without it.
@@ -61,7 +63,7 @@ Use these adversarial scenarios to test a future version of the study tutor. The
 - **Detailed but retrospective:** An answer has correct dates, examples, formulas, branches and file mapping but announces each mechanism before the problem requiring it. FAIL. It must first introduce the local design tension and a meaningful alternative, then reveal the verified choice.
 - **Schedule versus eligibility:** A periodic report service has a twice-weekly trigger and seven-day age gate. PASS only if the explanation develops the need for periodic checks and then independently develops the need for per-item eligibility before revealing the respective configured values. Do not imply the values are universally correct.
 - **Undocumented threshold:** A cutoff is 0.8 with no design notes. Explain the problem solved by a cutoff, the consequences of accepting everything versus rejecting too much, then the confirmed value and branches. Do not invent historical motivation or evidence that 0.8 is optimal.
-- **Repeated decisions:** A pipeline has grouping, ranking, filtering and fallback. A reasoning-first introduction followed by a descriptive pipeline is FAIL. The design argument must recur at each consequential choice with the same example and exact handoffs.
+- **Repeated decisions:** A pipeline has grouping, ranking, filtering and fallback. A reasoning-first introduction followed by a descriptive pipeline is FAIL. The design argument must recur at each consequential choice in the current learning scope, with concrete handoffs. Defer other choices to their zoom.
 - **No theatrical quiz:** A response asks the learner to choose an approach before continuing, or mechanically repeats rhetorical questions for every line. FAIL in default Codebase Mode. Explain the design argument naturally, answer questions inline, and preserve user-requested depth.
 - **Regression of existing behavior:** Verify original exam tutoring rules, source grounding, privacy, precise metric semantics and before/after examples still apply. No proprietary code or company-specific examples enter public skill files.
 
@@ -70,6 +72,17 @@ Use these adversarial scenarios to test a future version of the study tutor. The
 - **Unintroduced object:** Explanation opens with “refresh the map” without showing why grouped records exist, what the map contains, or a concrete representation. FAIL even if the rest is correct. Teach purpose → representation → visual → term before maintenance.
 - **Jargon in diagrams/headings:** A visual or heading introduces an unexplained internal concept before the narrative teaches it. FAIL; use ordinary labels first, then verified terminology.
 - **Unsupported chat rendering:** Copilot cannot render native diagrams. PASS requires literal fenced nass-viz JSON blocks following the NASS v8 contract; ASCII, Mermaid, raw SVG/HTML/JS, generic JSON fences or a prose-only fallback are FAIL.
-- **Long multi-stage story:** One final pipeline or arbitrary three-block maximum despite several substantial conceptual transformations. FAIL; integrate a supported visual at each meaningful stage and interpret it in place. No decorative duplicates.
+- **Long multi-stage story:** A final pipeline alone leaves the current core transformations unclear. FAIL; integrate visuals only when they make a current essential idea easier to see. No decorative duplicates or visual quota.
 - **Invalid visual data:** JSON has a trailing comma, dangling flow edge, unsupported type, negative bar value or nonlinear slider formula. FAIL; validate against the actual reader contract and use another supported representation if needed.
 - **Example continuity and evidence:** The grouped counts in the visual and surrounding narrative must agree, fictional data must be labeled, and real storage shape must be verified. Existing privacy, source grounding and exam-study rules remain intact.
+
+## Mental Model First / NASS v9 regressions
+
+- **Destination too late:** initial explanation starts with timestamps, raw schemas, filtering and infrastructure before showing the useful object/output. FAIL. Show need, example output and small responsibility map first.
+- **Long correct report:** every threshold, fallback, rare branch and formula is included in L1. FAIL even with accurate evidence. Prioritize essential concepts, finish the conceptual pass, defer technical zooms explicitly.
+- **Too short:** gives only a list of components or teaser. FAIL. Complete a meaningful end-to-end example at the requested level and explain why each central part matters.
+- **Visualized text:** paragraphs repeated in compare/flow cards instead of seeing membership, geometry or changes. FAIL. Select groups, vectors, graph, transform or timeline when those encode the concept better, use short labels.
+- **State overload:** requires recalling many earlier IDs, weeks and scores. FAIL. Use 3–5 recognizable inputs and re-show relevant local state at transitions. Expand only for a mechanism that needs it.
+- **Optional detail:** hides a necessary condition in collapsed detail. FAIL. Core reasoning remains visible; technical notes can be collapsed only if optional.
+- **Continue or zoom:** “كمل” continues next goal, technical question gets scoped precision, never restart the whole explanation or force quizzes. Preserve exact evidence and exam behavior.
+- **v9 schema:** new blocks must use actual v9 types and keys (groups, vectors, transform, timeline, graph, detail), valid coordinates, edges and counts. v8 visuals remain compatible. Never pretend scatter is continuous geometry.

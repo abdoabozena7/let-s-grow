@@ -7,7 +7,7 @@
 
 Use **the same skill** for two modes: **Codebase Story Mode** when exploring real engineering code, or **Exam Study Mode** when studying lectures and solving instructor problems. The original exam-tutoring rules remain intact.
 
-With Copilot connected to the files your workplace permits, the code mode explains: **the actual problem → why this approach → real input/decision/output flow → verified groups of files → architectural trade-offs → AI-generated-code review questions**. It deliberately avoids syntax, invented file responsibilities and forced quizzes until you ask for technical depth. **NEW:** No Logical Jumps—every important term, number, threshold, transformation and decision gets a clear meaning, evidence, small before/after example, negative path when relevant, and handoff to the next stage. Conceptual depth is **not** technical syntax.
+With Copilot connected to the files your workplace permits, the code mode explains: **the actual problem → why this approach → real input/decision/output flow → verified groups of files → architectural trade-offs → AI-generated-code review questions**. It deliberately avoids syntax, invented file responsibilities and forced quizzes until you ask for technical depth. **Mental Model First:** show the desired result early, explain a small responsibility map, then zoom into coherent mechanisms. Precise constants and rare branches are deferred unless relevant; no logical gaps within the current learning goal.
 
 **[Copilot setup and copyable prompts](COPILOT-SETUP.md)** · **[Codebase storytelling protocol](references/codebase-storytelling.md)** · **[Example explanations](references/codebase-examples.md)**
 
@@ -72,6 +72,8 @@ MIT-style sharing is not presumed; please respect the repository owner's preferr
 
 Codebase Story Mode now builds the design problem and meaningful alternatives before revealing each verified implementation choice. It distinguishes plausible engineering rationale from documented intent and exact configured values, throughout the running example rather than only in an introduction. This is mandatory by default, not an optional mode or a forced quiz. Exam Study Mode is unchanged.
 
-### Visual-first reading with NASS v8
+### Mental-model visuals with NASS v9
 
-Codebase explanations teach the purpose and concrete shape of each important concept before naming it, and include frequent inline reader-native `nass-viz` JSON blocks. Copilot does not need to render them: copy the Markdown reply into NASS Visual Reader v8. See the [NASS authoring contract and supported examples](references/nass-visual-reader.md). No ASCII or chat-specific fallback based on Copilot's display capabilities.
+Codebase explanations teach the purpose and concrete shape of each important concept before naming it, and include purposeful inline reader-native `nass-viz` JSON blocks. Copilot does not need to render them: copy the Markdown reply into NASS Visual Reader v9. See the [NASS authoring contract and supported examples](references/nass-visual-reader.md). No ASCII or chat-specific fallback based on Copilot's display capabilities.
+
+NASS v9 adds groups, equal-scale 2D vectors, step-through transformations, timelines, undirected graphs and collapsed optional detail. Choose visuals for comprehension, not quantity. All v8 types remain compatible.

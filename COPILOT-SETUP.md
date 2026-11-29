@@ -50,3 +50,5 @@ The skill is generic and does not grant new access. Copilot can only see files a
 
 - https://code.visualstudio.com/docs/agent-customization/agent-skills
 - https://docs.github.com/en/copilot/concepts/customizations/agent-skills
+
+For codebase explanations, use Mental Model First (complete conceptual overview before technical zooms) and the [NASS v9 authoring contract](references/nass-visual-reader.md). Update your personal installed skill files and reopen the agent session if discovery is cached. No company repo change is required.

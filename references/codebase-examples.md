@@ -1,5 +1,18 @@
 # Codebase Story Mode — style and acceptance examples
 
+**Use these as focused mechanism/technical examples, not an instruction to deliver every example or detail in L1.** The Mental Model First protocol in SKILL.md governs depth and ordering. The default opening below demonstrates the intended level.
+
+## Default L1 opening (fictional shop)
+
+عندنا تلات أسئلة عن متجر: فين طلبي؟ الشحنة هتوصل إمتى؟ إزاي أرجع المنتج؟ صاحب المتجر محتاج يعرف الناس مهتمة بإيه بدل ما يقرأ كل سؤال لوحده. طب ما نجمع الأسئلة اللي بتعبر عن نفس الاحتياج تحت اسم واحد؟ شكل النتيجة كده:
+
+```nass-viz
+{"type":"groups","title":"نفس الأسئلة بعد تنظيمها — مثال افتراضي","groups":[{"label":"متابعة الطلب","items":["فين طلبي؟","الشحنة هتوصل إمتى؟"]},{"label":"الاسترجاع","items":["إزاي أرجع المنتج؟"]}]}
+```
+
+كل مجموعة لها اسم وأسئلة توضّح المقصود. لو النظام الحقيقي بيسميها Topic، دلوقتي الاسم بقى ليه معنى. محتاجين نكتشف المجموعات أول مرة، نعرف السؤال الجديد ينتمي لفين، ونحدّث المجموعات لما احتياجات الناس تتغير. دي الصورة العامة؛ لو الكود يدعمها، اشرح المرور البسيط من السؤال للنتيجة، ثم اختار السؤال التالي للـzoom. لا تبدأ بتواريخ أو جداول قاعدة البيانات أو معادلات التشابه. استخدم مخطط صغير لو هيختصر المجهود.
+
+
 These are **invented teaching scenarios**, not documentation of a real company, repository or codebase. Replace illustrative details with verified code facts, or state that the repository could not be inspected.
 
 ## A. Categorizing a very large collection of AI-related events/pages

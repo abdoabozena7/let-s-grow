@@ -1,12 +1,12 @@
-# NASS Visual Reader v8 — authoring contract
+# NASS Visual Reader v9 — authoring contract
 
-The user reads copied agent replies in NASS, not necessarily in the agent's chat UI. This contract is based on the v8 reader's fenced Markdown parser and allowlisted JSON renderers. No proprietary source, reader HTML or workspace data is stored here.
+The user reads copied agent replies in NASS, not necessarily in the agent's chat UI. This contract is based on the v8/v9 reader's fenced Markdown parser and allowlisted JSON renderers. No proprietary source, reader HTML or workspace data is stored here.
 
-## Mandatory visual-first Codebase Story Mode
+## Mental-model-first Codebase Story Mode
 
 Teach the object before naming it: show the ordinary input, why it is insufficient, propose a concrete representation, make its shape visible, explain its fields/relationships and utility, THEN introduce the actual system term. Example: scattered bookshop questions → desire to recognize common interests → groups of related questions with names and representative members → show the groups → only then introduce “topic map” if the inspected implementation actually uses that concept. Distinguish illustrative grouping from actual persisted structure. Do not assume the learner understands an earlier state merely because the code has it; explain its construction or origin before using it in a new story. A heading, diagram label, caption or analogy must not introduce an unexplained term ahead of its meaning.
 
-Use frequent meaningful visuals inline: one for each major new conceptual object, data transformation, consequential branch/choice or quantitative relationship that benefits from seeing it. For a substantial multi-stage explanation, normally several blocks, distributed throughout the story (often one or more per major stage). Never impose a global 1–3-block cap. No visual for trivial answers or where it would be misleading; don't draw decorative duplicates. Explain briefly what to look at before each block, and interpret the result and handoff after it. Preserve exact data and all branches in surrounding prose, not solely hidden in clickable details.
+Use visuals when they reduce mental work at the current learning level. Show the desired object early, then the small map of responsibilities; avoid text-heavy diagrams and visual quotas. Prefer concrete membership, geometry, changing state and actual relationships over text boxes. Keep labels short; surrounding prose supplies the causal argument, not a duplicate transcription. Optional technical notes may be collapsed with detail; do not hide core understanding. L1 does not require a visual for every branch or every technical number. The v9 additions below are preferred where appropriate. All v8 types remain supported.
 
 ## Output transport — independent of chat capabilities
 
@@ -63,8 +63,46 @@ Use normal Markdown tables for actual record rows, matrices or exact numeric dat
 
 ## Pre-send checks
 
-- Every significant new term is earned through purpose, example and visible shape before naming it.
-- Visuals appear at the point of learning, not only after the full story.
+- Every essential new term is earned through purpose and a concrete representation before naming it.
+- Visuals appear when they reduce cognitive load; no required count or repetition.
 - Each block parses as JSON, uses a supported type and valid references, and agrees with the running example and prose; do not claim live data or measured results for fictional inputs.
 - No fallback based solely on whether the agent chat renders visuals, and no forced quiz.
 - Preserve Design Reconstruction, source evidence, precise counts/branches, privacy and the existing exam curriculum.
+
+## v9 native mental-model types
+
+**groups:** 1–6 groups, each label and 1–8 string items. Show actual membership, not an invented grouping result.
+
+```nass-viz
+{"type":"groups","title":"نفس الأسئلة بعد تنظيمها — مثال افتراضي","groups":[{"label":"متابعة الطلب","items":["فين طلبي؟","الشحنة هتوصل إمتى؟"]},{"label":"الاسترجاع","items":["إزاي أرجع المنتج؟"]}]}
+```
+
+**vectors:** 1–6 vectors with label, finite numeric x/y (absolute value at most 1e9), optional detail. Equal-scale arrows from zero, nonzero vectors only; hypothetical 2D teaching projection is not actual model dimensionality.
+
+```nass-viz
+{"type":"vectors","title":"اتجاهات المعنى — أرقام افتراضية","vectors":[{"label":"فين طلبي؟","x":1,"y":0.15},{"label":"الشحنة هتوصل إمتى؟","x":0.9,"y":0.35},{"label":"استرجاع المنتج","x":0.15,"y":1}]}
+```
+
+**transform:** 2–8 frames with label, 1–12 items (label, value, optional status normal/added/removed/changed/kept), optional note. Explicit before/after states with next/previous. To show removal, include the removed item in the relevant frame.
+
+```nass-viz
+{"type":"transform","title":"من صفوف متكررة إلى نصوص مختارة — مثال افتراضي","frames":[{"label":"قبل","items":[{"label":"فين طلبي؟","value":"7"},{"label":"فين طلبي؟","value":"5"},{"label":"استرجاع المنتج","value":"3"}]},{"label":"بعد الجمع","items":[{"label":"فين طلبي؟","value":"12","status":"changed"},{"label":"استرجاع المنتج","value":"3","status":"kept"}],"note":"نفس النص بقى صف واحد."}]}
+```
+
+**timeline:** 2–8 ordered items with label, title, optional detail. Categorical order; spacing does not represent duration.
+
+```nass-viz
+{"type":"timeline","title":"فحص الموقع — مثال افتراضي","items":[{"label":"الاثنين","title":"حفظ نسخة","detail":"بداية المثال"},{"label":"الأربعاء","title":"فحص فقط","detail":"النسخة حديثة"},{"label":"الاثنين التالي","title":"تحديث","detail":"مثال على مرور مدة كافية"}]}
+```
+
+**graph:** 2–8 nodes with unique id, label, x/y in [0,1], optional detail; 0–20 explicit undirected edges as ID pairs. Coordinates are illustrative layout, not measured distance. No automatic connections when edges is empty.
+
+```nass-viz
+{"type":"graph","title":"علاقات تشابه افتراضية","nodes":[{"id":"a","label":"سؤال أ","x":0.1,"y":0.2},{"id":"b","label":"سؤال ب","x":0.5,"y":0.2},{"id":"c","label":"سؤال ج","x":0.9,"y":0.2},{"id":"d","label":"سؤال منفصل","x":0.5,"y":0.85}],"edges":[["a","b"],["b","c"]]}
+```
+
+**detail:** title and plain-text text up to 12000 characters; collapsed by default. Use only for optional details, not essential prerequisites.
+
+```nass-viz
+{"type":"detail","title":"تفاصيل إضافية (اختياري)","text":"هنا مكان الإعدادات أو الحالات الطرفية اللي مش محتاجها عشان تفهم الفكرة الأساسية."}
+```
