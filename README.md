@@ -72,8 +72,10 @@ MIT-style sharing is not presumed; please respect the repository owner's preferr
 
 Codebase Story Mode builds the design problem before revealing the major choices that matter to the current learning goal. It distinguishes plausible rationale from documented intent and defers implementation details until useful. The cognitive-load gate checks early payoff, local examples, purposeful visuals and meaningful closure. Local Depth, Global Simplicity also prevents compressed technical inventories: explain one local mechanism with prerequisite concepts and visible representations, while keeping the global overview simple. Exam Study Mode is unchanged.
 
-### Mental-model visuals with NASS v9
+### Mental-model visuals and editorial design with NASS v10
 
-Codebase explanations teach the purpose and concrete shape of each important concept before naming it, and include purposeful inline reader-native `nass-viz` JSON blocks. Copilot does not need to render them: copy the Markdown reply into NASS Visual Reader v9. See the [NASS authoring contract and supported examples](references/nass-visual-reader.md). No ASCII or chat-specific fallback based on Copilot's display capabilities.
+Codebase explanations teach the purpose and concrete shape of each important concept before naming it, and include purposeful inline reader-native `nass-viz` JSON blocks. Copilot does not need to render them: copy the Markdown reply into NASS Visual Reader v10. See the [NASS authoring contract and supported examples](references/nass-visual-reader.md). No ASCII or chat-specific fallback based on Copilot's display capabilities.
 
 NASS v9 adds groups, equal-scale 2D vectors, step-through transformations, timelines, undirected graphs and collapsed optional detail. Choose visuals for comprehension, not quantity. All v8 types remain compatible.
+
+NASS v10 adds a clearer heading/body hierarchy, narrower reading measure, and native `lesson` (definition/question/takeaway) and `roadmap` blocks. The skill now requires semantic Markdown hierarchy for substantial explanations, short connected paragraphs, selective emphasis, and purposeful visuals without losing local reasoning depth. All previous visual formats remain compatible.

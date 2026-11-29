@@ -1,4 +1,4 @@
-# NASS Visual Reader v9 — authoring contract
+# NASS Visual Reader v10 — authoring contract
 
 The user reads copied agent replies in NASS, not necessarily in the agent's chat UI. This contract is based on the v8/v9 reader's fenced Markdown parser and allowlisted JSON renderers. No proprietary source, reader HTML or workspace data is stored here.
 
@@ -6,7 +6,13 @@ The user reads copied agent replies in NASS, not necessarily in the agent's chat
 
 Teach the object before naming it: show the ordinary input, why it is insufficient, propose a concrete representation, make its shape visible, explain its fields/relationships and utility, THEN introduce the actual system term. Example: scattered bookshop questions → desire to recognize common interests → groups of related questions with names and representative members → show the groups → only then introduce “topic map” if the inspected implementation actually uses that concept. Distinguish illustrative grouping from actual persisted structure. Do not assume the learner understands an earlier state merely because the code has it; explain its construction or origin before using it in a new story. A heading, diagram label, caption or analogy must not introduce an unexplained term ahead of its meaning.
 
-Use visuals when they reduce mental work at the current learning level. Show the desired object early, then the small map of responsibilities; avoid text-heavy diagrams and visual quotas. Prefer concrete membership, geometry, changing state and actual relationships over text boxes. Keep labels short; surrounding prose supplies the causal argument, not a duplicate transcription. Optional technical notes may be collapsed with detail; do not hide core understanding. L1 does not require a visual for every branch or every technical number. A diagram should be understandable at a glance from the preceding explanation; avoid long labels, repeated text, and mandatory clicking for core understanding. For a focused mechanism, a visual is necessary when its meaning depends on seeing a representation or relationship that prose would force the reader to construct mentally. Separate visuals for successive genuinely different representations (e.g. vectors, then their representative direction, then a threshold decision) when teaching them, rather than a single crowded flow diagram. The global overview need not show deferred internals. The v9 additions below are preferred where appropriate. All v8 types remain supported.
+Use visuals when they reduce mental work at the current learning level. Show the desired object early, then the small map of responsibilities; avoid text-heavy diagrams and visual quotas. Prefer concrete membership, geometry, changing state and actual relationships over text boxes. Keep labels short; surrounding prose supplies the causal argument, not a duplicate transcription. Optional technical notes may be collapsed with detail; do not hide core understanding. L1 does not require a visual for every branch or every technical number. A diagram should be understandable at a glance from the preceding explanation; avoid long labels, repeated text, and mandatory clicking for core understanding. For a focused mechanism, a visual is necessary when its meaning depends on seeing a representation or relationship that prose would force the reader to construct mentally. Separate visuals for successive genuinely different representations (e.g. vectors, then their representative direction, then a threshold decision) when teaching them, rather than a single crowded flow diagram. The global overview need not show deferred internals. The v9 and v10 additions below are preferred where appropriate. All v8 and v9 types remain supported.
+
+## Editorial hierarchy in v10
+
+Use one standalone Markdown H1 for substantial replies, H2 for main learning questions and H3 for genuinely distinct sub-ideas. Paragraphs are short and connected, with blank lines. The reader scales typography automatically (at default 18px body, roughly 33px H1, 25px H2, 20px H3). Use actual semantic headings instead of bold-only labels embedded in prose. Keep bold selective; use inline code for identifiers, literals or actual code, not ordinary Arabic or English words. The reader does not infer a teaching structure from a wall of prose.
+
+Use native editorial blocks only when they make a meaningful definition, question, conclusion or responsibility map easier to scan. The text is plain text, not Markdown or HTML. No visual quota, do not duplicate prose, keep essential reasoning visible.
 
 ## Output transport — independent of chat capabilities
 
@@ -105,4 +111,18 @@ Use normal Markdown tables for actual record rows, matrices or exact numeric dat
 
 ```nass-viz
 {"type":"detail","title":"تفاصيل إضافية (اختياري)","text":"هنا مكان الإعدادات أو الحالات الطرفية اللي مش محتاجها عشان تفهم الفكرة الأساسية."}
+```
+
+## v10 native editorial types
+
+**lesson:** kind must be one of `definition`, `question`, `takeaway`; title is a nonempty string up to 100 characters; text is a nonempty plain-text string up to 500 characters. Distinct visual roles; not an arbitrary HTML/card container.
+
+```nass-viz
+{"type":"lesson","kind":"definition","title":"Topic","text":"مجموعة ليها اسم وأمثلة بتوضح الاحتياج المشترك، مش قائمة بكل سؤال ممكن يدخلها."}
+```
+
+**roadmap:** title nonempty up to 100 characters; items array of 2–5 objects, each title nonempty up to 80 characters and detail nonempty plain text up to 180 characters. All items are visible. Explain conceptual responsibilities without falsely implying runtime order.
+
+```nass-viz
+{"type":"roadmap","title":"ثلاث مسؤوليات مفاهيمية","items":[{"title":"اكتشاف المجموعات","detail":"إزاي نعرف الاحتياجات المشتركة؟"},{"title":"استخدام المجموعات","detail":"إزاي نحدد مكان سؤال جديد؟"},{"title":"تحديث المجموعات","detail":"إزاي نواكب تغير الاهتمامات؟"}]}
 ```

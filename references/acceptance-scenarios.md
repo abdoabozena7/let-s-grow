@@ -89,7 +89,7 @@ Scope these checks to the requested learning level. Detailed threshold, edge and
 
 ## Fresh-session cognitive-load acceptance test
 
-Test in a new agent session using the installed skill and the same unfamiliar feature that previously produced an exhaustive report. Invoke only the skill and request understanding of the feature, without restating teaching rules: this tests the skill rather than a compensating prompt. Review the rendered NASS v9 reply. PASS only if all are true, including the concept-density checks below:
+Test in a new agent session using the installed skill and the same unfamiliar feature that previously produced an exhaustive report. Invoke only the skill and request understanding of the feature, without restating teaching rules: this tests the skill rather than a compensating prompt. Review the rendered NASS v10 reply. PASS only if all are true, including the concept-density checks below:
 
 1. Early destination: a concrete useful output appears within the opening few paragraphs, before implementation detail.
 2. Complete conceptual pass: one small example reaches a useful end-to-end outcome and the main responsibilities have an understandable reason to exist. Not just a component list or teaser.
@@ -109,3 +109,11 @@ Follow-up test: send only "كمل". PASS if it develops the next coherent mechan
 - **Geometry left to imagination:** Agent defines embeddings/representative directions in words despite a suitable NASS vectors renderer. FAIL when teaching that local mechanism; use actual supported illustrative arrows with clearly labeled hypothetical coordinates. Do not require geometric drawings in an unrelated overview.
 - **Term introduced too early:** Overview names a deferred internal algorithm or structure without establishing meaning. FAIL if it adds cognitive load without serving the current goal. Use a plain-language responsibility instead.
 - **Continuation:** User says "كمل"; agent starts next meaningful question, briefly re-shows local input and develops its ideas in order. FAIL if it repeats the whole overview or compresses all remaining internals into one paragraph.
+
+## Editorial hierarchy / NASS v10 regressions
+
+- **Wall of prose:** a substantial correct explanation contains two large paragraphs or inline bold section names, with no meaningful standalone heading hierarchy. FAIL. Use an informative H1, H2 learning questions and H3 only when useful; connected short paragraphs and whitespace.
+- **Cosmetic improvement only:** many headings and cards but the explanation still compresses unfamiliar dependent concepts. FAIL. Preserve Local Depth, Global Simplicity and the Cognitive Load Gate.
+- **Excessive segmentation:** one heading/card per sentence, decorative duplication or unnecessary emphasis. FAIL. Group connected ideas naturally and make hierarchy reflect actual learning structure.
+- **Native editorial blocks:** valid lesson kind/title/text and roadmap item counts/fields, plain text only. PASS when used for genuine teaching purpose; no mandatory count. Old v8/v9 blocks must remain valid.
+- **Scan test:** read only title, section headings and meaningful visuals; can the learner identify the destination and current question? Then read the prose; can they follow the reasoning without hidden essential details? Both must pass.

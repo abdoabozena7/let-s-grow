@@ -1,6 +1,6 @@
 # Codebase Storytelling — Mental Model First
 
-This is the single detailed protocol for codebase explanations. Optimize comprehension, not word count or coverage per turn. The governing rules in SKILL.md take precedence over older example styles. Use the NASS v9 contract for portable visuals.
+This is the single detailed protocol for codebase explanations. Optimize comprehension, not word count or coverage per turn. The governing rules in SKILL.md take precedence over older example styles. Use the NASS v10 contract for portable visuals.
 
 ## 1. Investigation and privacy
 
@@ -45,12 +45,20 @@ Reconnect each goal to the map. After the learner has the conceptual model, prov
 
 ## 4. Visual selection
 
-NASS v9 is the default rendering target. Read nass-visual-reader.md. Use groups when showing membership, vectors when geometry matters, graph for actual undirected edges, transform for changing state, timeline for time order, flow for directed responsibility/sequence, bars/chart for quantitative comparisons, and detail for optional technical notes. A visual must answer a real question faster than prose; short labels, no duplication, no arbitrary visual count. If a concept isn't accurately drawable in supported types, use a precise example, not a fake plot. Native exam interactions remain available when explicitly requested outside NASS. Do not switch formats because Copilot cannot render.
+NASS v10 is the default rendering target. Read nass-visual-reader.md. Use groups when showing membership, vectors when geometry matters, graph for actual undirected edges, transform for changing state, timeline for time order, flow for directed responsibility/sequence, bars/chart for quantitative comparisons, and detail for optional technical notes. A visual must answer a real question faster than prose; short labels, no duplication, no arbitrary visual count. If a concept isn't accurately drawable in supported types, use a precise example, not a fake plot. Native exam interactions remain available when explicitly requested outside NASS. Do not switch formats because Copilot cannot render.
 
-## 5. Cognitive-load review before sending
+## 5. Editorial teaching design — structure for the reader
+
+A substantial explanation is a designed reading page, not an unbroken chat transcript. Use one meaningful H1, H2 for major learning questions, H3 for dependent concepts where needed; make headings stand alone in Markdown. Follow the learning order, not the file tree. Use readable short paragraphs with blank lines and one main idea per paragraph. Headings should communicate the next question in ordinary language; no jargon ahead of its explanation. Avoid excessive bold, inline code for ordinary terms, and fake bold headings embedded in a paragraph. Avoid fragmenting a simple point into many headings.
+
+Use a native lesson block for an important definition, engineering question or takeaway when visual separation helps. Use a native roadmap for a few major conceptual responsibilities when it reduces reading effort; each entry is visible without interaction. Neither is a requirement at every stage. Put real diagrams close to what they teach. Preserve the causal argument in readable prose; do not repeat content across headings, prose, cards and summaries. No arbitrary visual quotas or word limits. Optional technical detail can be collapsed only if nonessential.
+
+The reader sets font hierarchy and spacing automatically; the agent supplies semantic Markdown structure and supported NASS JSON. Never invent HTML styling or rely on a native chat renderer. End a coherent local learning unit with a clear result and its relevance to the whole.
+
+## 6. Cognitive-load review before sending
 
 Use the mandatory gate in SKILL.md. First choose the learning outcome, then remove or defer everything that does not help reach it. Check the explanation as a reader who has not seen the source: can they identify the input, see the useful result, understand the reason for the major responsibilities and follow one small example to its outcome? They should not need to mentally simulate a large dataset, remember remote definitions or read a diagram as another paragraph. Re-show local state, use meaningful names, and choose the visual that makes the relation immediately visible. Close the idea before moving on. A request for depth increases the quality of the current causal explanation; it does not automatically increase the number of concepts covered. Scan each paragraph for unexplained technical nouns and overloaded transitions. A low word count with high concept density fails just as a long report does. Do not add a compulsory appendix full of deferred material.
 
-## 6. Quality check
+## 7. Quality check
 
 Could the reader retell the goal, desired output, core responsibilities and current decision without memorizing implementation details? Is the first view complete at its intended level? Is the explanation natural Egyptian Arabic with verified terminology, accurate examples and causal handoffs? Is the optional detail genuinely optional, not hidden essential content? Did we preserve read-only and evidence boundaries? If the answer is a long report with diagrams attached, restructure it.

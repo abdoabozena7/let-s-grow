@@ -162,3 +162,31 @@ Generic fictional shop, no workplace data. Assume an inspected illustrative syst
 "حد القبول ده بنسميه Threshold. لما نختار من المجموعات المعروفة اللي عدّت الحد، أو نسيب السؤال بلا مجموعة لو مفيش اختيار مؤهل، دي فكرة Classification. كده فهمنا إزاي نستخدم المجموعات بعد ما اتبنت. لسه فيه سؤال منفصل: إمتى نغيّر تعريف المجموعة لو ظهر نوع جديد من الأسئلة؟"
 
 These are several short connected beats serving one learning outcome. If the actual mechanism differs, preserve the actual behavior. In a real answer do not introduce a separate mechanism such as scheduling, extraction or repair within this focused teaching unit. No forced quota; each visual has a distinct job.
+
+## Editorial teaching design — formatted opening (generic fictional example)
+
+The following illustrates visual hierarchy and reading rhythm, not a complete explanation or a mandatory template. Use a natural title, then real headings for meaningful transitions.
+
+> FAIL: two giant paragraphs with inline bold labels, several unfamiliar terms, and a final diagram. Even a good reader cannot infer a missing teaching structure.
+
+A good opening uses the following structure in the actual answer (not as a quote):
+
+# إزاي نفهم الناس بتدور على إيه؟
+
+تخيل إنك صاحب متجر وعايز تعرف احتياجات الناس بدل ما تقرأ كل سؤال لوحده.
+
+## من أسئلة متفرقة لمجموعات مفهومة
+
+Show a small concrete groups visual and explain the representation before naming it. A definition may then be highlighted if useful:
+
+```nass-viz
+{"type":"lesson","kind":"definition","title":"Topic","text":"مجموعة ليها اسم وأمثلة بتوضح الاحتياج المشترك، مش قائمة بكل سؤال ممكن يدخلها."}
+```
+
+## طيب هننفذ الفكرة دي إزاي؟
+
+```nass-viz
+{"type":"roadmap","title":"ثلاث مسؤوليات مفاهيمية","items":[{"title":"اكتشاف المجموعات","detail":"إزاي نعرف الاحتياجات المشتركة؟"},{"title":"استخدام المجموعات","detail":"إزاي نحدد مكان سؤال جديد؟"},{"title":"تحديث المجموعات","detail":"إزاي نواكب تغير الاهتمامات؟"}]}
+```
+
+Then develop one local mechanism with its own question heading, connected prose and the appropriate actual visual. Do not introduce every algorithm in the roadmap. A takeaway block is optional at a meaningful closure. Avoid duplicating prose inside the blocks. Use verified code evidence and label examples fictional.

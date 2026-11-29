@@ -40,7 +40,7 @@ This is the **same original portable study skill**, now with an additional **Cod
 
 **Start from zero (new chat):**
 
-> /study-my-way أنا أول مرة أفهم الـfeature دي. اشرحلي من الصفر عشان أقدر أفهم وأصمم الـapproach بنفسي. استخدم NASS v9.
+> /study-my-way أنا أول مرة أفهم الـfeature دي. اشرحلي من الصفر عشان أقدر أفهم وأصمم الـapproach بنفسي. استخدم NASS v10.
 
 **Test the installed skill:** Use the short new-chat prompt above with a selected feature or file. Do not paste a giant teaching prompt that masks whether the skill works. Read the response in NASS, apply the fresh-session checks in references/acceptance-scenarios.md, then send `كمل` and a focused technical question to test progression. Fail dense summaries that name several dependent unfamiliar mechanisms in one paragraph, even if the response is short. Local Depth, Global Simplicity reduces breadth rather than shortening the causal explanation.
 
@@ -53,4 +53,6 @@ The skill is generic and does not grant new access. Copilot can only see files a
 - https://code.visualstudio.com/docs/agent-customization/agent-skills
 - https://docs.github.com/en/copilot/concepts/customizations/agent-skills
 
-For codebase explanations, use Mental Model First (complete conceptual overview before technical zooms) and the [NASS v9 authoring contract](references/nass-visual-reader.md). Update your personal installed skill files and reopen the agent session if discovery is cached. No company repo change is required.
+For codebase explanations, use Mental Model First (complete conceptual overview before technical zooms) and the [NASS v10 authoring contract](references/nass-visual-reader.md). Update your personal installed skill files and reopen the agent session if discovery is cached. No company repo change is required.
+
+Use the v10 reader for the new lesson and roadmap blocks. Evaluate editorial hierarchy as well as understanding: meaningful headings, short connected paragraphs, local diagrams, and no dense or decorative cards.
