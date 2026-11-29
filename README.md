@@ -70,7 +70,7 @@ MIT-style sharing is not presumed; please respect the repository owner's preferr
 
 ### Design-reconstruction teaching
 
-Codebase Story Mode builds the design problem before revealing the major choices that matter to the current learning goal. It distinguishes plausible rationale from documented intent and defers implementation details until useful. The cognitive-load gate checks early payoff, local examples, purposeful visuals and meaningful closure. Exam Study Mode is unchanged.
+Codebase Story Mode builds the design problem before revealing the major choices that matter to the current learning goal. It distinguishes plausible rationale from documented intent and defers implementation details until useful. The cognitive-load gate checks early payoff, local examples, purposeful visuals and meaningful closure. Local Depth, Global Simplicity also prevents compressed technical inventories: explain one local mechanism with prerequisite concepts and visible representations, while keeping the global overview simple. Exam Study Mode is unchanged.
 
 ### Mental-model visuals with NASS v9
 

@@ -125,3 +125,40 @@ PASS (generic fictional shop): "وصلنا تلات أسئلة عن المتجر
 "كده بدل ما عندنا ٣ نصوص متناثرة، عندنا مجموعتين نقدر نستخدمهم لفهم الناس بتسأل عن إيه. لو الكود الحقيقي بيسمي التجميعة دي topic map، دلوقتي نقدر نسميها خريطة المواضيع ونبدأ نفكر إزاي نحافظ عليها مع تغيّر الأسئلة." This is a conceptual sketch, not a claim about a real storage structure. Use the exact actual schema when explaining the implementation.
 
 Use the same reader-native format for later concepts and decisions, not just this first picture. See [NASS format](nass-visual-reader.md).
+
+
+## Local Depth, Global Simplicity — one mechanism, not a compressed inventory
+
+Generic fictional shop, no workplace data. Assume an inspected illustrative system really compares numeric semantic representations, uses a representative direction, and rejects insufficient matches. The drawings below are teaching simplifications, not measured model outputs or a claim about any specific production centroid formula.
+
+**FAIL:** "النظام بيعمل sampling، وبعدين LLM وembeddings، ويطلع centroid ويستخدم threshold في classification." Even if accurate, it introduces a stack of dependent concepts without building their meaning.
+
+**PASS global orientation:** "عندنا مجموعات بتعبّر عن احتياجات الناس. محتاجين نكتشفها، ونعرف السؤال الجديد ينتمي لفين، ونحدّثها لو الاهتمامات اتغيرت." Show a small input and useful grouped output before this map. Then choose one question: how do we decide where a new question belongs?
+
+**PASS local explanation:**
+
+"فين طلبي؟ والشحنة هتوصل إمتى؟ نصين مختلفين، بس الاتنين عن متابعة الطلب. لو الكمبيوتر قارن الحروف بس، ممكن ما يلاحظش الشبه. طب لو عندنا طريقة تحول كل نص لأرقام بحيث المعاني القريبة تطلع في اتجاهات قريبة؟ تخيل التلات أسئلة كأنهم أسهم:"
+
+```nass-viz
+{"type":"vectors","title":"اتجاهات مختلفة للمعاني — مثال ثنائي الأبعاد افتراضي","vectors":[{"label":"أين طلبي؟","x":1,"y":0.2},{"label":"متى تصل الشحنة؟","x":0.8,"y":0.4},{"label":"كيف أسترجع المنتج؟","x":0.1,"y":1}]}
+```
+
+"السهمين بتوع الطلب قريبين من بعض، والاسترجاع اتجاهه مختلف. ده مجرد مثال مرسوم في بُعدين؛ الأرقام الحقيقية بتنتج من الموديل. التمثيل الرقمي للنص اسمه Embedding."
+
+"دلوقتي عندنا سهم لكل سؤال في المجموعة. لو عايزين نعرف السؤال الجديد قريب من المجموعة، ممكن نقارن بكل أمثلتها. أو نعمل سهم يمثل اتجاهها العام، زي متوسط الأسهم، ونقارن بيه."
+
+```nass-viz
+{"type":"vectors","title":"اتجاه يمثل المجموعة — مثال مبسط","vectors":[{"label":"أين طلبي؟","x":1,"y":0.2},{"label":"متى تصل الشحنة؟","x":0.8,"y":0.4},{"label":"متوسط السهمين","x":0.9,"y":0.3}]}
+```
+
+"السهم المتوسط هنا بيسهّل المقارنة. ده تصور مبسط لفكرة Centroid؛ لو الكود بيطبّع المتوسط أو يدخل اسم المجموعة في الحسبة، اشرح ده لما يبقى لازم للفهم، وما تدعيش إن الرسم هو الحساب الفعلي."
+
+"بس لو سؤال الاسترجاع أقرب لمجموعة الشحن من كل الاختيارات التانية، مش معناه إنه عن الشحن. محتاجين نسمح للمجموعة تقول: السؤال بعيد، مش بتاعي. شوف الفرق بين درجتين افتراضيتين:"
+
+```nass-viz
+{"type":"bars","title":"قبول السؤال — درجات وحد افتراضيان","max":1,"threshold":0.7,"items":[{"label":"متابعة طلبي","value":0.9,"note":"قريب كفاية"},{"label":"استرجاع المنتج","value":0.3,"note":"لا يدخل هذه المجموعة"}]}
+```
+
+"حد القبول ده بنسميه Threshold. لما نختار من المجموعات المعروفة اللي عدّت الحد، أو نسيب السؤال بلا مجموعة لو مفيش اختيار مؤهل، دي فكرة Classification. كده فهمنا إزاي نستخدم المجموعات بعد ما اتبنت. لسه فيه سؤال منفصل: إمتى نغيّر تعريف المجموعة لو ظهر نوع جديد من الأسئلة؟"
+
+These are several short connected beats serving one learning outcome. If the actual mechanism differs, preserve the actual behavior. In a real answer do not introduce a separate mechanism such as scheduling, extraction or repair within this focused teaching unit. No forced quota; each visual has a distinct job.

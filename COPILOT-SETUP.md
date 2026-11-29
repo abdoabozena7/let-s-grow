@@ -42,7 +42,7 @@ This is the **same original portable study skill**, now with an additional **Cod
 
 > /study-my-way أنا أول مرة أفهم الـfeature دي. اشرحلي من الصفر عشان أقدر أفهم وأصمم الـapproach بنفسي. استخدم NASS v9.
 
-**Test the installed skill:** Use the short new-chat prompt above with a selected feature or file. Do not paste a giant teaching prompt that masks whether the skill works. Read the response in NASS, apply the fresh-session checks in references/acceptance-scenarios.md, then send `كمل` and a focused technical question to test progression.
+**Test the installed skill:** Use the short new-chat prompt above with a selected feature or file. Do not paste a giant teaching prompt that masks whether the skill works. Read the response in NASS, apply the fresh-session checks in references/acceptance-scenarios.md, then send `كمل` and a focused technical question to test progression. Fail dense summaries that name several dependent unfamiliar mechanisms in one paragraph, even if the response is short. Local Depth, Global Simplicity reduces breadth rather than shortening the causal explanation.
 
 ## Company privacy and scope
 
