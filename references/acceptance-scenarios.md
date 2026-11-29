@@ -127,3 +127,15 @@ Follow-up test: send only "كمل". PASS if it develops the next coherent mechan
 - **Information lost between turns:** overview omits a major discovered mechanism and no next zoom identifies it; "كمل" repeats the summary or forgets the mechanism. FAIL. Maintain the compact coverage map and resume with a worked local explanation. Do not claim exhaustive coverage prematurely.
 - **Hidden core:** collapsed note contains required Input, operation or output, or an essential guard. FAIL. Core teaching is visible; optional implementation facts may use valid detail blocks, not fabricated tabs or nested visuals.
 - **Evidence and regression:** fictional data must be labeled; cite actual verified files/symbols and distinguish inference from code behavior. No proprietary material in public examples. Preserve existing Exam Study Mode and NASS v10 formats.
+
+
+## Worked Visual Explanation regressions
+
+- **Static algorithm:** a graph, correct algorithm name and final selected items are shown, but the reader must compute why the next item wins and how remaining requirements change. FAIL. Include the relevant initial and intermediate states, choice reason, updated requirements and final output with verified examples.
+- **Settings avalanche:** one paragraph combines the core algorithm, limits, quality metrics, retries and fallback. FAIL. Teach the operation with a small trace; then explain each consequential safeguard and its concrete effect in separate beats. A condition needed for the trace appears before it is applied.
+- **Invalid worked trace:** a count changes without explanation, a tie contradicts the rule, a fictional parameter appears as production, or a failure path is invented. FAIL. Check arithmetic and decisions against source and explicitly identify illustrative assumptions or unknown behavior.
+- **Unsupported interaction:** explanation invents an animated graph schema, JS or new renderer despite NASS v10. FAIL. Use graph for relationships and existing transform frames for actual state changes; keep the essential decision and result visible in prose.
+- **Visualized paragraphs:** transform frames are long prose descriptions, not concrete changed data. FAIL. Use short labels and current values; put causal reasoning beside the visual. No decorative quota.
+- **Overlong multi-mechanism response:** all mechanisms are fully traced at once by default although the user has not explicitly requested a single exhaustive answer. FAIL when this makes the learning unit unreadable. Complete orientation and a meaningful unit, preserve remaining coverage, continue on request. Never omit causal steps to fit a length target.
+- **Personalization conflict:** older preferences for minimal headings or continuous exhaustive storytelling override the active editorial/visual protocol. FAIL. Follow current user intent and skill, without silently editing stored preferences.
+- **Regression:** canonical English technical terms, source-backed defining rules, coverage tracking, editorial structure, exam rules and supported NASS v10 schemas remain intact.

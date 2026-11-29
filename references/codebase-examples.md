@@ -222,3 +222,28 @@ Fictional support-message grouping system; assume inspection confirms an extract
 ```
 
 In a real answer, optional detail must contain useful verified facts, not a generic instruction to inspect code. This note merely marks the fictional example's limits. Preserve all requested substantive mechanisms with a small coverage map, not an exhaustive report or a promise of future work without user continuation.
+
+
+## Worked Visual Explanation — generic greedy coverage
+
+This is an invented workshop example, not a description of any workplace algorithm. Assume an illustrative implementation chooses the kit covering the most currently uncovered tasks, breaks ties alphabetically, and stops when all tasks are covered. The greedy algorithm is not guaranteed optimal in general.
+
+**FAIL:** "Greedy selects maximum coverage, resolves ties, then stops. It also has limits and fallback." This leaves all execution to the reader.
+
+**PASS:** معانا أربع شغلانات لازم نغطيهم بأدوات، وكل Kit فيه أدوات مختلفة. عايزين نختار Kits قليلة من غير ما نسيب شغلانة ملهاش أداة. الـInput شكله كده:
+
+```nass-viz
+{"type":"groups","title":"Input — fictional tool kits","groups":[{"label":"Kit A","items":["Cut","Drill","Measure"]},{"label":"Kit B","items":["Sand","Measure"]},{"label":"Kit C","items":["Drill","Sand"]}]}
+```
+
+ممكن نختار كل الـKits، بس هنكرر أدوات كتير. طب نبدأ بالـKit اللي يغطي أكبر عدد من الشغلانات اللي لسه محتاجة أدوات؟ بعد كل اختيار نشيل الشغلانات اللي اتغطت من قائمة المطلوب ونحسب الاختيار اللي بعده على الباقي، مش على العدد الأصلي. ده Greedy Coverage.
+
+```nass-viz
+{"type":"transform","title":"Greedy coverage — fictional workshop example","frames":[{"label":"Initial state","items":[{"label":"Selected kits","value":"None"},{"label":"Uncovered tasks","value":"Cut · Drill · Measure · Sand"}],"note":"Goal: cover every task with as few kits as this greedy run finds."},{"label":"Choose Kit A","items":[{"label":"Selected kits","value":"A","status":"added"},{"label":"Uncovered tasks","value":"Sand","status":"changed"}],"note":"A covers three uncovered tasks; B and C cover two each."},{"label":"Choose Kit B","items":[{"label":"Selected kits","value":"A, B","status":"changed"},{"label":"Uncovered tasks","value":"None","status":"changed"}],"note":"B and C each cover Sand; the fictional alphabetical tie-break chooses B."}]}
+```
+
+في أول خطوة Kit A غطى Cut وDrill وMeasure. فضل Sand بس. دلوقتي Kit B وKit C متعادلين: كل واحد هيغطي Sand. في المثال الافتراضي الـTie-break بالأبجدية، فاختارنا B. الـOutput هو A وB؛ الأربع شغلانات اتغطوا.
+
+لو فيه شغلانة زي Paint ولا Kit بيغطيها، الخوارزمية مش المفروض تفضل تختار أدوات للأبد. لازم يبقى فيه قرار واضح لما مفيش أي اختيار بيقلل المطلوب. المثال هنا مش بيحدد الـFallback الحقيقي؛ في شرح كود فعلي ارجع للسلوك المؤكد قبل ما تقول بيحصل إيه.
+
+لاحظ إننا فهمنا الحركة الأساسية قبل أي شروط إضافية. لو الكود الحقيقي فيه minimum count أو quality gate، اشرح كل شرط بعد ما يبقى سبب وجوده مفهوم، وبيّن تأثيره على نفس الحالة أو حالة حدية صغيرة. ما تحذفش الشرط ولا ترميه وسط قائمة أرقام. Use the real algorithm, not this hypothetical rule, in source-grounded explanations.

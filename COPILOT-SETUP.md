@@ -58,3 +58,6 @@ For codebase explanations, use Mental Model First (complete conceptual overview 
 Use the v10 reader for the new lesson and roadmap blocks. Evaluate editorial hierarchy as well as understanding: meaningful headings, short connected paragraphs, local diagrams, and no dense or decorative cards.
 
 For a new feature, the short test prompt should produce English engineering terminology in Egyptian-Arabic prose, an early mental model, and actual worked mechanisms (Input, operation, Output and defining rules). Judge both comprehension and information preservation, not only response length or presentation. NASS v10 remains compatible.
+
+
+For the fresh-session test, inspect a nontrivial mechanism: the explanation should perform the intermediate calculations or state changes for the learner using existing NASS v10 blocks. A static graph with a dense paragraph of rules is not a pass. Keep English terminology and verified actual rules, and check that older minimal-heading or exhaustive-story preferences do not override the active skill. No memory changes are required.

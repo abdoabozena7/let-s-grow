@@ -83,3 +83,8 @@ NASS v10 adds a clearer heading/body hierarchy, narrower reading measure, and na
 ### English-first terminology and layered mechanism depth
 
 Codebase Mode keeps canonical English engineering terms in Egyptian-Arabic explanations and visuals. A from-scratch or design-oriented request moves from the mental model to concrete mechanism teaching: Input, operation, Output, consequential rules and handoff. Optional implementation notes use existing NASS v10 detail blocks; remaining substantial mechanisms stay in a compact coverage map for continuation. No arbitrary word limit or summary-only response.
+
+
+### Worked Visual Explanation
+
+Nontrivial mechanisms now include a concrete execution trace with meaningful intermediate states and reasons, not just an algorithm summary or a before/after picture. Existing NASS v10 transform, graph, vectors and bars blocks show what changes and why. Explain defining rules at their point of use, then separate additional safeguards, exact configuration and fallback. Preserve local depth without expanding every unrelated mechanism in one reply. Older stylistic preferences do not override the current teaching protocol.
