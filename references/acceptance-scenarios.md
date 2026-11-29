@@ -64,3 +64,12 @@ Use these adversarial scenarios to test a future version of the study tutor. The
 - **Repeated decisions:** A pipeline has grouping, ranking, filtering and fallback. A reasoning-first introduction followed by a descriptive pipeline is FAIL. The design argument must recur at each consequential choice with the same example and exact handoffs.
 - **No theatrical quiz:** A response asks the learner to choose an approach before continuing, or mechanically repeats rhetorical questions for every line. FAIL in default Codebase Mode. Explain the design argument naturally, answer questions inline, and preserve user-requested depth.
 - **Regression of existing behavior:** Verify original exam tutoring rules, source grounding, privacy, precise metric semantics and before/after examples still apply. No proprietary code or company-specific examples enter public skill files.
+
+## Concept-first and NASS v8 regression scenarios
+
+- **Unintroduced object:** Explanation opens with “refresh the map” without showing why grouped records exist, what the map contains, or a concrete representation. FAIL even if the rest is correct. Teach purpose → representation → visual → term before maintenance.
+- **Jargon in diagrams/headings:** A visual or heading introduces an unexplained internal concept before the narrative teaches it. FAIL; use ordinary labels first, then verified terminology.
+- **Unsupported chat rendering:** Copilot cannot render native diagrams. PASS requires literal fenced nass-viz JSON blocks following the NASS v8 contract; ASCII, Mermaid, raw SVG/HTML/JS, generic JSON fences or a prose-only fallback are FAIL.
+- **Long multi-stage story:** One final pipeline or arbitrary three-block maximum despite several substantial conceptual transformations. FAIL; integrate a supported visual at each meaningful stage and interpret it in place. No decorative duplicates.
+- **Invalid visual data:** JSON has a trailing comma, dangling flow edge, unsupported type, negative bar value or nonlinear slider formula. FAIL; validate against the actual reader contract and use another supported representation if needed.
+- **Example continuity and evidence:** The grouped counts in the visual and surrounding narrative must agree, fictional data must be labeled, and real storage shape must be verified. Existing privacy, source grounding and exam-study rules remain intact.

@@ -71,3 +71,7 @@ MIT-style sharing is not presumed; please respect the repository owner's preferr
 ### Design-reconstruction teaching
 
 Codebase Story Mode now builds the design problem and meaningful alternatives before revealing each verified implementation choice. It distinguishes plausible engineering rationale from documented intent and exact configured values, throughout the running example rather than only in an introduction. This is mandatory by default, not an optional mode or a forced quiz. Exam Study Mode is unchanged.
+
+### Visual-first reading with NASS v8
+
+Codebase explanations teach the purpose and concrete shape of each important concept before naming it, and include frequent inline reader-native `nass-viz` JSON blocks. Copilot does not need to render them: copy the Markdown reply into NASS Visual Reader v8. See the [NASS authoring contract and supported examples](references/nass-visual-reader.md). No ASCII or chat-specific fallback based on Copilot's display capabilities.

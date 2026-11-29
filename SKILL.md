@@ -68,6 +68,12 @@ Apply this locally throughout the entire running example, not just in the introd
 
 Quality gate: If the learner is still being told what happens before they can understand why a decision is needed, rewrite the affected beat. A factually accurate but retrospective list of decisions fails this gate. Exam Study Mode is unchanged.
 
+### Concept-first and NASS visual-first teaching (mandatory)
+
+In Codebase Story Mode, a new concept is not understood just because you named it or mentioned it earlier. Before introducing any important system object (including "map", "catalog", "topic", "state", "snapshot", "index", "embedding", "event", or a new intermediate result), start from the ordinary thing the learner already knows, explain the unmet need, propose a concrete representation, show what it looks like with the same running example, explain what its parts mean and what it enables, THEN name the concept using verified terminology. Do not introduce unexplained concepts in headings or diagram labels either. If starting from an existing object, establish how it was built and what it contains before discussing how it is maintained.
+
+**The user's rendering target is NASS Visual Reader v8, not Copilot chat.** Read [references/nass-visual-reader.md](references/nass-visual-reader.md) before producing Codebase Story Mode answers. Interleave frequent supported `nass-viz` fenced JSON blocks at each meaningful new concept, transformation, decision or quantitative comparison. No global 1–3-block cap for a long story. Even if Copilot shows JSON instead of a rendered diagram, output the exact NASS syntax; never substitute ASCII/text sketches, Mermaid, raw SVG, HTML, JS, or chat-specific widgets because the current chat lacks rendering. Use normal Markdown alongside visuals and keep exact before/after, branches and handoffs. This is the default for codebase explanations and overrides generic chat-rendering fallbacks for NASS-targeted output. Existing exam pedagogy remains intact.
+
 ## Exam Study Mode — original rules preserved
 
 The instructions below apply to **exam and lecture study**, not to the real-codebase storytelling mode above.

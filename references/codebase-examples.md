@@ -98,3 +98,17 @@ FAIL: “The system checks twice weekly and refreshes reports older than seven d
 PASS: “إحنا عملنا تقرير للمتجر، بس الداتا بتتغير. طب نعيد بناء التقرير مع كل عملية جديدة؟ ينفع لو محتاجين تحديث لحظي، بس ممكن نكرر شغل كتير. فممكن بدل كده نعمل فحص دوري؛ يوميًا أو أسبوعيًا مثلًا. الكود في المثال اختار فرصتين للفحص في الأسبوع. بس لو متجر اتحدث من يومين، هل كل فرصة فحص معناها نعيد بناء تقريره؟ لأ، ممكن نفصل بين ميعاد الفحص وعمر تقرير المتجر. الكود هنا اشترط مرور سبعة أيام. لو عمر التقرير خمسة أيام هيتساب؛ لو ثمانية أيام هيدخل، مع افتراض تحقق باقي الشروط. ليه سبعة تحديدًا مش خمسة؟ ده محتاج دليل على قرار المعايرة، مش مجرد وجود الرقم في الكود. كده المرحلة الجاية هتاخد المتاجر المؤهلة بس.”
 
 The example demonstrates a design argument, not an account of what the actual authors thought. Use real code to resolve equality boundaries and preserve the same record throughout.
+
+## Concept-before-name and reader-native visual example
+
+FAIL: "هنراجع الخريطة كل أسبوع." The learner has no idea what the object is, its contents, or why it exists. A later picture does not fix the initial unexplained dependency.
+
+PASS (generic fictional shop): "وصلنا تلات أسئلة عن المتجر: سؤال عن سعر كتاب، وسؤال عن الشحن، وسؤال عن وقت التوصيل. لو سبنا كل سؤال لوحده، هنصعّب على نفسنا معرفة الاهتمامات المشتركة. طب ما نعمل مجموعتين: واحدة للأسعار، وواحدة للشحن والتوصيل؟ تخيل شكلها كده، وكل مجموعة ليها اسم والأسئلة اللي تحتها."
+
+```nass-viz
+{"type":"flow","title":"تجميع الأسئلة المتشابهة — مثال افتراضي","nodes":[{"id":"raw","label":"أسئلة متناثرة","detail":"إيه سعر كتاب؟ وهل فيه شحن؟ وإمتى يوصل الطلب؟"},{"id":"price","label":"أسعار الكتب","detail":"إيه سعر كتاب؟"},{"id":"shipping","label":"الشحن والتوصيل","detail":"هل فيه شحن؟ وإمتى يوصل الطلب؟"}],"edges":[["raw","price"],["raw","shipping"]]}
+```
+
+"كده بدل ما عندنا ٣ نصوص متناثرة، عندنا مجموعتين نقدر نستخدمهم لفهم الناس بتسأل عن إيه. لو الكود الحقيقي بيسمي التجميعة دي topic map، دلوقتي نقدر نسميها خريطة المواضيع ونبدأ نفكر إزاي نحافظ عليها مع تغيّر الأسئلة." This is a conceptual sketch, not a claim about a real storage structure. Use the exact actual schema when explaining the implementation.
+
+Use the same reader-native format for later concepts and decisions, not just this first picture. See [NASS format](nass-visual-reader.md).
