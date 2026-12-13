@@ -16,6 +16,20 @@ This is the **same original portable study skill**, now with an additional **Cod
 4. Open your approved company workspace in VS Code and use GitHub Copilot **Agent Mode**. Open the Command Palette and `Chat: Open Customizations` to inspect Skills; if listed, invoke `/study-my-way`.
 5. Automatic selection is not guaranteed: if necessary, use the explicit slash command and ask for a *codebase story*. Company/enterprise policy can restrict skills or agent access; don't bypass those rules.
 
+## Update an existing personal installation
+
+The clone command above is for a new installation only. For a Git-based installation, check the existing copy before updating it:
+
+```powershell
+$skill = "$HOME\.copilot\skills\study-my-way"
+git -C $skill remote -v
+git -C $skill status --short
+```
+
+If the remote points to this repository and the working tree is clean, run `git -C $skill pull --ff-only`. If the remote differs, local changes exist, or the pull fails, stop and inspect the existing copy rather than overwriting or resetting it. For a ZIP-based installation, back up the current skill folder and replace the skill files with the latest extracted root contents; do not create a second nested installation.
+
+Reopen Copilot's agent session, verify the discovered skill path, and use the fresh-session test below. Updating files alone does not prove that the host loaded the new instructions.
+
 ## Copyable first prompts
 
 **First look at a feature:**
