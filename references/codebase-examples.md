@@ -1,8 +1,8 @@
 # Codebase Story Mode — style and acceptance examples
 
-**Use these as focused mechanism/technical examples, not an instruction to deliver every example or detail in L1.** The Mental Model First protocol in SKILL.md governs depth and ordering. The default opening below demonstrates the intended level.
+**Examples below are scoped to the specific learner question they illustrate, never defaults to copy.** A first-time project or infrastructure explanation must not imitate a focused feature example or start with its records, percentages or algorithms. Use the governing scope and opening rules in SKILL.md.
 
-## Default L1 opening (fictional shop)
+## Focused feature opening (fictional shop; not a project-level default)
 
 عندنا تلات أسئلة عن متجر: فين طلبي؟ الشحنة هتوصل إمتى؟ إزاي أرجع المنتج؟ صاحب المتجر محتاج يعرف الناس مهتمة بإيه بدل ما يقرأ كل سؤال لوحده. طب ما نجمع الأسئلة اللي بتعبر عن نفس الاحتياج تحت اسم واحد؟ شكل النتيجة كده:
 
@@ -169,7 +169,7 @@ The following illustrates visual hierarchy and reading rhythm, not a complete ex
 
 > FAIL: two giant paragraphs with inline bold labels, several unfamiliar terms, and a final diagram. Even a good reader cannot infer a missing teaching structure.
 
-A good opening uses the following structure in the actual answer (not as a quote):
+For this particular feature, the following shows one possible editorial structure. It is not a general opening template:
 
 # إزاي نفهم الناس بتدور على إيه؟
 

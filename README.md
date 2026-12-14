@@ -108,3 +108,7 @@ A first-time project explanation assumes general engineering literacy, not knowl
 ### v16 — semantic navigation and diagrams
 
 The v16 authoring contract separates numbered explanations from actionable checklists and adds grouped circular-node topology diagrams with explicit connections. Older formats remain supported. Use the matching v16 HTML reader for topology; all teaching and evidence rules remain in place.
+
+### Scope-first opening refinement
+
+First-time explanations match the user's actual question: project, architecture, feature or algorithm. A clear title and recognizable real situation come before specialized examples. No mandatory early numerical result, fixed input count or arbitrary worked subfeature. Deep explanations cover real mechanisms at the requested level, and worked traces remain required when the selected mechanism needs them. Existing formats and exam study remain unchanged.

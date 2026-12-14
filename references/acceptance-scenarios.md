@@ -91,9 +91,9 @@ Scope these checks to the requested learning level. Detailed threshold, edge and
 
 Test in a new agent session using the installed skill and the same unfamiliar feature that previously produced an exhaustive report. Invoke only the skill and request understanding of the feature, without restating teaching rules: this tests the skill rather than a compensating prompt. Review the rendered NASS v10 reply. PASS only if all are true, including the concept-density checks below:
 
-1. Early destination: a concrete useful output appears within the opening few paragraphs, before implementation detail.
-2. Complete conceptual pass: one small example reaches a useful end-to-end outcome and the main responsibilities have an understandable reason to exist. Not just a component list or teaser.
-3. Low working-memory demand: normally 3–5 recognizable example items, locally restated at transitions; no requirement to track many numbers, dates, symbolic IDs or versions across the answer.
+1. Opening comprehension: title and first paragraph identify the actual requested subject and why it matters in familiar language. A useful output/example can appear early only if meaningful at that point; no required calculation.
+2. Complete conceptual pass: cover the requested mental model and meaningful relationships. A local worked example is required when the selected mechanism needs intermediate reasoning, not for every first-time project overview.
+3. Low working-memory demand: use a small example only when useful, with locally restated state and no fixed item count; no unexplained numbers or IDs.
 4. Selective depth: actual mechanism Input, operation, Output and defining constraints remain visible; irrelevant numerical calibration, formulas, cache, rare branches and file inventory are deferred or optional. No obligatory technical appendix.
 5. Useful visuals: valid NASS blocks actually encode membership, relationships or state change when suitable; they do not simply repeat text. No quota or decorative diagrams.
 6. Natural language: terms follow meaning, short causal paragraphs are connected, no forced quiz or generic real-talk.
@@ -121,7 +121,7 @@ Follow-up test: send only "كمل". PASS if it develops the next coherent mechan
 ## English terminology / layered depth regressions
 
 - **Arabic technical substitutions:** Query, Citation, Sampling and Coverage are repeatedly replaced by translated Arabic technical nouns after introduction. FAIL. Explain meaning naturally in Egyptian Arabic, then consistently use the verified English term in prose and visuals. Everyday Arabic remains welcome; no jargon-first glossary.
-- **Deep request ends at orientation:** user asks to understand from scratch to design a similar feature; answer only explains components and their purpose. FAIL. Show the whole mental model briefly, then fully work at least one central mechanism at L2 and additional mechanisms as the requested scope permits. Preserve a compact map of remaining substantive mechanisms.
+- **Deep request ends at orientation:** FAIL if a from-scratch design request receives only names and purposes. Explain actual mechanisms at the requested level. A system architecture requires its real environment, constraints and handoffs; a local algorithm requires its actual worked transitions. Do not substitute one level for the other.
 - **Invisible operation:** "LLM extracts and refines topics" without the actual input/context, task, output contract, plausible before/after and handoff. FAIL. Show the mechanism with small concrete examples, accurate source evidence and relevant failure path; keep invented model responses clearly labeled.
 - **Defining rule omitted:** explanation teaches an acceptance decision but omits the verified threshold or denominator that determines the outcome. FAIL; show the actual rule and meaningful boundary in the current mechanism. Optional calibration or rare branches can be local detail.
 - **Information lost between turns:** overview omits a major discovered mechanism and no next zoom identifies it; "كمل" repeats the summary or forgets the mechanism. FAIL. Maintain the compact coverage map and resume with a worked local explanation. Do not claim exhaustive coverage prematurely.
@@ -201,3 +201,9 @@ These are manual host-behavior checks, not evidence that a Copilot session was e
 - Log-only or completion-only clipboard: do not claim that a teaching answer exists. The reader preserves the original; request the actual final answer. A missing end marker is not proof of complete delivery.
 - Normal Markdown with an intentionally taught command or fenced code sample: preserve that content. Do not interpret example tool names as a reason to strip the lesson. Preserve existing visual and teaching rules.
 - A learning request with existing skill preferences does not require memory votes or execution of unrelated commands. Use authorized investigation only when necessary and deliver substantive teaching, not a transcript.
+
+## First-opening and scope regression
+
+- Broad request about a large remote data system: FAIL if the answer opens with a narrow report metric, unexplained identity linkage, invented percentages or a poetic title. PASS if the title identifies the actual system question, the opening establishes a recognizable data-processing need and a concrete constraint, then teaches the relevant environment and relationships. A local report is optional evidence later, not the default topic.
+- Different topic: a newcomer asks why a deployment architecture uses multiple services. Explain the deployment problem and relevant actors, not a random endpoint's test fixture. If the user instead explicitly asks how the endpoint calculates a metric, teach its denominator and intermediate calculations fully.
+- Check opening in isolation for clear subject, action, relevance and meaning. Reject vague abstract language, unexplained referents, dense code-switching and obligatory hooks. No fixed numbers, examples, or output-first quota. Preserve accurate source facts and all v16.1 transport/visual/Exam rules.
