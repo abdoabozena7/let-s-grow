@@ -166,3 +166,9 @@ These are manual host-behavior checks, not evidence that a Copilot session was e
 - **Verification is a list:** four independent checks. PASS for a concise actionable Markdown checklist with unverified items unchecked; FAIL for nested groups/cards or visually checked claims without evidence.
 - **Visual benefit:** a list of file entrypoints stays a list. A real conditional fallback is drawn with its condition and outcomes. FAIL for diagrams that duplicate prose or hide independent facts in padded cards. No visual quotas.
 - **Regression:** meaningful existing visual types, full final delivery and exam-mode complete worked outputs remain supported; private examples must not enter public skill files.
+
+## Natural code-switching regressions
+
+- **Common technical vocabulary:** FAIL: a response preserves Spark and HDFS in English but repeatedly translates Query, Server, Gateway, Storage, Filter, Row and Response into Arabic substitutes. PASS: uses their canonical English spellings in natural Egyptian sentences from first relevant use, explains unfamiliar meaning in context, and avoids forced English for ordinary conversation.
+- **Whole-response consistency:** headings, diagram labels, captions, checklists and paragraphs use the same English technical terms. No jargon-first inventory, ornamental analogies replacing the real names, or backticks merely for English words.
+- **Preserved teaching:** obstacle → solution → next obstacle reasoning, visual benefit gate, source evidence and complete final delivery remain intact; explicit language requests take precedence.

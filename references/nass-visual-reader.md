@@ -167,3 +167,7 @@ For a user explicitly targeting an older reader, keep the appropriate existing f
 ## v15 selection refinement — same schemas, simpler presentation
 
 A visual should beat a plain explanation at its actual teaching job. Use a normal Markdown list for independent actions and file references; use `- [ ]` for actionable verification steps not yet performed. Do not use groups/metrics for ordinary lists or a handful of facts already stated. Keep useful journey, decision, data-layout, topology and state diagrams when they reveal a relationship the text alone makes harder to see. Reconstruct successive genuine obstacles in causal order, not as a fixed three-part template. The v15 reader retains the v13 formats. Styling remains the reader's responsibility.
+
+## Natural Egyptian-English engineering labels
+
+Use familiar English engineering terms even for ordinary technical concepts (Query, Request, Response, Server, Gateway, Storage, File, Filter, Row, Cluster, Logs), not just named products. Egyptian Arabic connects the ideas and explains why. A journey can read "Local → Gateway → Spark → Response" with natural Egyptian descriptions. Avoid formal Arabic translations or repeated metaphors in place of the English term. Keep ordinary Arabic natural, do not force English everywhere, and do not use backticks merely to style terms. All schemas stay unchanged.

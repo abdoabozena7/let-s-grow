@@ -96,3 +96,7 @@ Current authoring contract: **v13**. The new reader supports connected `journey`
 ### v15 — comprehension before decoration
 
 The v15 teaching refinement favors a causal problem → solution → next problem story when the design genuinely has successive constraints. It applies a per-visual usefulness gate: simple verification procedures use Markdown checklists, independent items use ordinary lists, and diagrams reveal actual relationships or transformations. The v13 visual schema remains compatible; there is no new format requirement.
+
+### Natural Egyptian-English engineering speech
+
+English-first now covers familiar everyday engineering vocabulary (Query, Request, Response, Server, Filter, Storage, Row, Logs), not only named algorithms and products. Egyptian Arabic remains the story and reasoning language; no literal technical translation or forced English for ordinary words. Applies to prose and visuals without changing reader formats.
