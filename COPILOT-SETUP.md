@@ -87,3 +87,7 @@ For the fresh-session test, inspect a nontrivial mechanism: the explanation shou
 ## NASS v13 visual-first test
 
 Use the matching v13 HTML reader for the new journey, decision and data-layout blocks. Start a fresh session with /study-my-way and request an explanation of a multi-stage process with a real fallback. The final response should show connected handoffs, the actual branching condition and both outcomes, not a list of independent transform tables. No extra prompting to force visuals should be needed. If using an earlier reader explicitly request its compatible formats. Verify the final response and render the resulting Markdown; successful repository update does not prove the host used the skill.
+
+## v16 reader test
+
+With the matching v16 reader, request an ordered explanation and a real shared-resource relationship. The final Markdown should use a numbered list for the learning sequence, checkboxes only for actionable verification, and a valid topology only when it improves understanding. Existing visual schemas remain supported. A Git update alone does not establish actual Copilot behavior.

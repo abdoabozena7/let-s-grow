@@ -104,3 +104,7 @@ English-first now covers familiar everyday engineering vocabulary (Query, Reques
 ### First-encounter prerequisite gate
 
 A first-time project explanation assumes general engineering literacy, not knowledge of the project's environment or specialized architecture. It teaches the necessary conceptual dependencies and shared/local/remote context before relying on new terms. Early payoff uses familiar roles; detailed architecture diagrams and verification steps follow the relevant teaching. A silent first-use audit covers headings, prose, visuals and examples. Meaningful real-world stakes motivate the story; no forced hooks or unverified deployment claims. Reader formats remain unchanged.
+
+### v16 — semantic navigation and diagrams
+
+The v16 authoring contract separates numbered explanations from actionable checklists and adds grouped circular-node topology diagrams with explicit connections. Older formats remain supported. Use the matching v16 HTML reader for topology; all teaching and evidence rules remain in place.

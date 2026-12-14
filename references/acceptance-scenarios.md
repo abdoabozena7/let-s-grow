@@ -188,3 +188,9 @@ These are manual host-behavior checks, not evidence that a Copilot session was e
 - **Definition dependency:** FAIL if an unfamiliar term is defined solely using several more unfamiliar terms, or if a first-use label is merely expanded from an acronym. PASS if the learner can explain the concrete object, purpose and relationship before relying on it. Do not teach basic terms already demonstrated or every ordinary word.
 - **End-to-end first request:** PASS for closing the requested conceptual relationships, environment, key mechanisms and handoffs in learning order, and explicitly naming real remaining scope if necessary. FAIL for dropping foundational context to satisfy an early overview or postponing the user's requested whole map without reason.
 - **Regression:** natural Egyptian-English speech, context-led curiosity, visual-benefit gate, source grounding, useful worked units and final-response delivery are intact. Narrow questions remain direct. Do not use private workplace data in public examples.
+
+## v16 regressions
+
+- **Ordered explanation:** a list of three learning questions or ordered steps is delivered as Markdown numbered items, not unchecked tasks or decorative cards. Genuine verification actions use checkboxes, and unrelated items use bullets. Explicit headings remain headings.
+- **Shared resources topology:** a many-to-one conceptual relationship uses actual short node labels and explicit valid edges and groups, when that visual helps. PASS if all nodes belong to exactly one group and the relationship meaning is explained. FAIL for invented links, unlabeled numeric circles, arbitrary markup, or a linear sequence falsely representing shared resources.
+- **Prerequisite and compatibility:** do not introduce unknown labels prematurely. Keep previous supported types, natural language, evidence boundaries and final-response delivery. An explicitly older reader receives its documented formats.

@@ -1,4 +1,4 @@
-# NASS Visual Reader v13 — authoring contract (includes v8–v12 compatibility)
+# NASS Visual Reader v16 — authoring contract (backward compatible)
 
 The user reads copied agent replies in NASS, not necessarily in the agent's chat UI. This contract is based on the v8/v9 reader's fenced Markdown parser and allowlisted JSON renderers. No proprietary source, reader HTML or workspace data is stored here.
 
@@ -179,3 +179,15 @@ Visual titles should identify the concrete question, data, relationship or actio
 ## Visual prerequisite gate for first encounters
 
 The first diagram must not be a detailed execution trace of unfamiliar actors. A useful early view can show a familiar input, simple roles and an observable result. Use the actual technical labels only after their meanings and necessary relationships are established in the visible reading order (or directly explained in simple terms at first use without introducing dependent jargon). Audit the heading, title, each stage/node, edge meaning, caption and optional note. Never defer essential prerequisites to a later paragraph or collapsed detail. After teaching the components, a full architecture/journey visual can connect them. No new schema or visual quota.
+
+## v16 — topology and semantic lists
+
+Markdown ordered lists express sequence, explanation and reading order; use `1.`, `2.`, `3.`. Use explicit headings for section titles. Unordered bullets express independent facts. Checkboxes are only for actual verifiable actions, not an alternate way to number ideas. The reader preserves these distinctions.
+
+**topology** (data-only): a grouped diagram with circular nodes containing their actual labels and optional icons, with explicit edges. `title` is a short string. `nodes`: array of 2–12 objects, each unique `id` (nonempty string ≤40), `label` (≤24), optional `icon` (same allowlist as journey), optional `detail` (≤350). `groups`: 1–4 objects, each `label` (≤65) and `nodes` (array of 1–4 IDs in display order); assign every node exactly once. `edges`: 0–24 explicit pairs of distinct valid node IDs. Optional boolean `directed` (default false); true draws arrows from first to second. Optional `caption` (≤700). No raw SVG, coordinates, styles, arbitrary markup or fabricated edges. Group layout adapts to screen width. Node details can be selected, but essential meaning must be apparent without interaction. A grouped relationship is not necessarily runtime flow; label conceptual examples and clarify what edges mean. Use only if it beats an ordinary list or prose.
+
+```nass-viz
+{"type":"topology","title":"Shared resources — conceptual example","nodes":[{"id":"a","label":"Engineer A","icon":"laptop"},{"id":"b","label":"Engineer B","icon":"laptop"},{"id":"c","label":"Shared Pool","icon":"server","detail":"A shared resource pool, not a dedicated machine for each person."}],"groups":[{"label":"Engineers","nodes":["a","b"]},{"label":"Remote resources","nodes":["c"]}],"edges":[["a","c"],["b","c"]],"directed":false,"caption":"Conceptual access relationships, not a network trace."}
+```
+
+For older readers, use the documented graph/flow/groups formats when appropriate. No schema changes to existing visual types.
