@@ -255,3 +255,11 @@ Illustrative situation A (large dataset): the learner wants to analyze a day of 
 Illustrative situation B (cache): the learner requests the same report twice. Show the repeated work, then what reusing the first result changes and why invalidation matters. This is a different opening, with different terminology and no prescribed number of problems.
 
 Anti-example: opening with all technology names, saying the lesson is a certain metaphorical story, and naming every section after that metaphor. This copies surface wording but misses the learner's situation. These examples are not text to reproduce. Adapt the underlying engagement principle to actual context and evidence.
+
+## First encounter — dependency-order examples (generic, not scripts)
+
+**FAIL:** “A client sends an authenticated request to a scheduler, which allocates containers on a cluster; a driver coordinates executors.” This may be a correct execution summary, but a newcomer has not learned what machines exist, who uses them, what resources are being allocated, or why these roles exist. A diagram of the same labels is not a repair.
+
+**PASS principle:** A learner wants to analyze a dataset too large for an ordinary local workflow. Give the concrete scale with its evidence or assumptions. Establish that the work can run on other machines; introduce a cluster as cooperating computers, and distinguish shared team resources from the learner's device where evidence supports that model. Teach storage, compute and resource allocation when each becomes relevant. Explain what a request carries and how authorized access works before using a specific authentication mechanism as a premise. Only then connect the real component names in the runtime diagram. Verify the actual deployment; this is a learning-order illustration, not a universal architecture or mandatory outline.
+
+**Different domain:** For a model inference service, first explain what a prediction request contains and what result is needed, then why batching multiple inputs could help; introduce batching and its trade-offs before discussing a batch scheduler. Do not assume knowledge of queues or GPUs if the learner has not demonstrated it. Use direct answers for familiar or narrow topics. The aim is prerequisite closure, not definitions of every English word.

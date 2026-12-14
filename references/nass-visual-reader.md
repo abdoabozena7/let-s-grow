@@ -175,3 +175,7 @@ Use familiar English engineering terms even for ordinary technical concepts (Que
 ## Context-led visual narration
 
 Visual titles should identify the concrete question, data, relationship or action being taught. Do not turn sample metaphors or the name of a teaching technique into recurring diagram labels, editorial titles or a fixed visual sequence. A useful visual belongs at the point where the learner needs to see the mechanism, regardless of how the surrounding narrative is phrased.
+
+## Visual prerequisite gate for first encounters
+
+The first diagram must not be a detailed execution trace of unfamiliar actors. A useful early view can show a familiar input, simple roles and an observable result. Use the actual technical labels only after their meanings and necessary relationships are established in the visible reading order (or directly explained in simple terms at first use without introducing dependent jargon). Audit the heading, title, each stage/node, edge meaning, caption and optional note. Never defer essential prerequisites to a later paragraph or collapsed detail. After teaching the components, a full architecture/journey visual can connect them. No new schema or visual quota.
