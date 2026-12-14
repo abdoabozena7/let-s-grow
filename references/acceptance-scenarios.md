@@ -159,3 +159,10 @@ These are manual host-behavior checks, not evidence that a Copilot session was e
 - **Visual relevance:** visual is placed near the question it resolves, with short readable labels and causal prose after/around it. FAIL for decorative duplicated cards, an unnecessary visual quota, or absent key information in the visible reading path.
 - **Transport and compatibility:** v13 payloads use the documented data-only schema, the actual final response contains the teaching unit, old schemas are retained, and explicitly older readers receive supported equivalents. The reader, not the model, decides presentation styling. Never place private workplace examples into public skill files.
 - **Evidence:** reported prior runs remain reported; approximate size extrapolations and claims of no downloads require independent logs/measurements before calling them confirmed.
+
+## v15 comprehension regressions
+
+- **Causal obstacles:** a design has successive storage, reading and processing constraints. PASS if the learner sees the simple attempted solution, its remaining problem, and why the next capability is needed. FAIL for an arbitrary tool inventory or invented obstacles.
+- **Verification is a list:** four independent checks. PASS for a concise actionable Markdown checklist with unverified items unchecked; FAIL for nested groups/cards or visually checked claims without evidence.
+- **Visual benefit:** a list of file entrypoints stays a list. A real conditional fallback is drawn with its condition and outcomes. FAIL for diagrams that duplicate prose or hide independent facts in padded cards. No visual quotas.
+- **Regression:** meaningful existing visual types, full final delivery and exam-mode complete worked outputs remain supported; private examples must not enter public skill files.

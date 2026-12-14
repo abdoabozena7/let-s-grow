@@ -163,3 +163,7 @@ New data-only renderers (in addition to all existing formats):
 ```
 
 For a user explicitly targeting an older reader, keep the appropriate existing flow, compare, groups or transform schemas rather than sending unsupported types. The visual-first editorial and final-response rules still apply. For v13, use the Apple-inspired reader presentation automatically; do not encode colors, fonts, CSS, JS or arbitrary icons in the JSON.
+
+## v15 selection refinement — same schemas, simpler presentation
+
+A visual should beat a plain explanation at its actual teaching job. Use a normal Markdown list for independent actions and file references; use `- [ ]` for actionable verification steps not yet performed. Do not use groups/metrics for ordinary lists or a handful of facts already stated. Keep useful journey, decision, data-layout, topology and state diagrams when they reveal a relationship the text alone makes harder to see. Reconstruct successive genuine obstacles in causal order, not as a fixed three-part template. The v15 reader retains the v13 formats. Styling remains the reader's responsibility.

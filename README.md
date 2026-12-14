@@ -92,3 +92,7 @@ Nontrivial mechanisms now include a concrete execution trace with meaningful int
 ## NASS v13 — visual-first teaching
 
 Current authoring contract: **v13**. The new reader supports connected `journey` diagrams, labeled `decision` branches and `data-layout` comparisons, in addition to existing visual types. The skill chooses diagrams by their semantic teaching purpose and puts them close to the relevant question. Full paths are visible, not just isolated state tables. The final-response delivery gate, existing teaching modes and older supported formats remain intact. Use the matching v13 HTML reader; explicitly older readers can use their supported equivalent formats. See [authoring contract](references/nass-visual-reader.md) and [manual acceptance scenarios](references/acceptance-scenarios.md).
+
+### v15 — comprehension before decoration
+
+The v15 teaching refinement favors a causal problem → solution → next problem story when the design genuinely has successive constraints. It applies a per-visual usefulness gate: simple verification procedures use Markdown checklists, independent items use ordinary lists, and diagrams reveal actual relationships or transformations. The v13 visual schema remains compatible; there is no new format requirement.
