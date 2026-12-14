@@ -1,4 +1,4 @@
-# NASS Visual Reader v10 — authoring contract
+# NASS Visual Reader v13 — authoring contract (includes v8–v12 compatibility)
 
 The user reads copied agent replies in NASS, not necessarily in the agent's chat UI. This contract is based on the v8/v9 reader's fenced Markdown parser and allowlisted JSON renderers. No proprietary source, reader HTML or workspace data is stored here.
 
@@ -138,3 +138,28 @@ Use normal Markdown tables for actual record rows, matrices or exact numeric dat
 ```nass-viz
 {"type":"roadmap","title":"ثلاث مسؤوليات مفاهيمية","items":[{"title":"اكتشاف المجموعات","detail":"إزاي نعرف الاحتياجات المشتركة؟"},{"title":"استخدام المجموعات","detail":"إزاي نحدد مكان سؤال جديد؟"},{"title":"تحديث المجموعات","detail":"إزاي نواكب تغير الاهتمامات؟"}]}
 ```
+
+
+## NASS v13 — visual-first authoring (backward compatible)
+
+Choose visuals by what the learner must understand, not by a quota. A journey is a connected sequence across actors; a transform is a changing state of the SAME object; a decision is an actual conditional branch; a diagram is a relationship/topology; a data-layout is a row/column reading comparison. For substantial mechanisms, begin with the concrete question and an early visual representation before a wall of prose. Give the diagram actual short labels, data and transitions; explain the causal reasoning around it. Do not repeat the diagram as a second list. Preserve source evidence, exact rules and current scope; optional details may be collapsed, essential facts may not. Use canonical English terms in natural Egyptian Arabic prose. Do not use inline code for ordinary English terminology: reserve it for literal paths, identifiers and expressions. Never use visual density as a proxy for teaching quality.
+
+New data-only renderers (in addition to all existing formats):
+
+- `journey`: title; stages (2–7) with label (≤65 chars), detail (≤180), optional value (≤60), note (≤500), icon. Each stage appears on one connected path, and optional notes can be selected. Do not invent temporal sequence or imply data movement without evidence. Icons: laptop, server, gateway, database, compute, filter, file, chart, check, cloud, branch, code, layers, clock. Optional caption (≤700).
+- `decision`: title; question (≤120); exactly two branches with condition (≤65), label (≤90), detail (≤240), optional output (≤120), icon (same enum), tone (success/warning/neutral). Optional merge (≤160) ONLY when the two paths truly share an output, optional caption. Separate independent paths from fallback decisions.
+- `data-layout`: title; columns (2–6 strings ≤32); rows (2–6 arrays with the same width, short string values ≤30); selected (unique zero-based column indices); optional caption. Illustrates row-oriented reading versus projected column reading using the same miniature table. Mark illustrative values and assumptions. It is not a byte-level performance benchmark.
+
+```nass-viz
+{"type":"journey","title":"رحلة طلب صغير","stages":[{"label":"Client","icon":"laptop","value":"1 request","detail":"يبعت الطلب"},{"label":"Worker","icon":"compute","detail":"ينفذ العملية"},{"label":"Result","icon":"file","value":"5 rows","detail":"يرجع النتيجة"}]}
+```
+
+```nass-viz
+{"type":"decision","title":"اختيار المصدر","question":"هل النسخة السريعة موجودة؟","branches":[{"condition":"موجودة","label":"Fast store","detail":"اقرأ النسخة الجاهزة","icon":"database","tone":"success"},{"condition":"مش موجودة","label":"Original store","detail":"اقرأ المصدر الأصلي","icon":"clock","tone":"warning"}],"merge":"Dataset"}
+```
+
+```nass-viz
+{"type":"data-layout","title":"اختيار الأعمدة — مثال افتراضي","columns":["ID","Price","HTML"],"rows":[["1","20","…"],["2","30","…"]],"selected":[0,1]}
+```
+
+For a user explicitly targeting an older reader, keep the appropriate existing flow, compare, groups or transform schemas rather than sending unsupported types. The visual-first editorial and final-response rules still apply. For v13, use the Apple-inspired reader presentation automatically; do not encode colors, fonts, CSS, JS or arbitrary icons in the JSON.

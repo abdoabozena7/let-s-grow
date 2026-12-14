@@ -88,3 +88,7 @@ Codebase Mode keeps canonical English engineering terms in Egyptian-Arabic expla
 ### Worked Visual Explanation
 
 Nontrivial mechanisms now include a concrete execution trace with meaningful intermediate states and reasons, not just an algorithm summary or a before/after picture. Existing NASS v10 transform, graph, vectors and bars blocks show what changes and why. Explain defining rules at their point of use, then separate additional safeguards, exact configuration and fallback. Preserve local depth without expanding every unrelated mechanism in one reply. Older stylistic preferences do not override the current teaching protocol.
+
+## NASS v13 — visual-first teaching
+
+Current authoring contract: **v13**. The new reader supports connected `journey` diagrams, labeled `decision` branches and `data-layout` comparisons, in addition to existing visual types. The skill chooses diagrams by their semantic teaching purpose and puts them close to the relevant question. Full paths are visible, not just isolated state tables. The final-response delivery gate, existing teaching modes and older supported formats remain intact. Use the matching v13 HTML reader; explicitly older readers can use their supported equivalent formats. See [authoring contract](references/nass-visual-reader.md) and [manual acceptance scenarios](references/acceptance-scenarios.md).

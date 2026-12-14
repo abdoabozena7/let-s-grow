@@ -83,3 +83,7 @@ For a new feature, the short test prompt should produce English engineering term
 
 
 For the fresh-session test, inspect a nontrivial mechanism: the explanation should perform the intermediate calculations or state changes for the learner using existing NASS v10 blocks. A static graph with a dense paragraph of rules is not a pass. Keep English terminology and verified actual rules, and check that older minimal-heading or exhaustive-story preferences do not override the active skill. No memory changes are required.
+
+## NASS v13 visual-first test
+
+Use the matching v13 HTML reader for the new journey, decision and data-layout blocks. Start a fresh session with /study-my-way and request an explanation of a multi-stage process with a real fallback. The final response should show connected handoffs, the actual branching condition and both outcomes, not a list of independent transform tables. No extra prompting to force visuals should be needed. If using an earlier reader explicitly request its compatible formats. Verify the final response and render the resulting Markdown; successful repository update does not prove the host used the skill.
