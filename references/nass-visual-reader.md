@@ -171,3 +171,7 @@ A visual should beat a plain explanation at its actual teaching job. Use a norma
 ## Natural Egyptian-English engineering labels
 
 Use familiar English engineering terms even for ordinary technical concepts (Query, Request, Response, Server, Gateway, Storage, File, Filter, Row, Cluster, Logs), not just named products. Egyptian Arabic connects the ideas and explains why. A journey can read "Local → Gateway → Spark → Response" with natural Egyptian descriptions. Avoid formal Arabic translations or repeated metaphors in place of the English term. Keep ordinary Arabic natural, do not force English everywhere, and do not use backticks merely to style terms. All schemas stay unchanged.
+
+## Context-led visual narration
+
+Visual titles should identify the concrete question, data, relationship or action being taught. Do not turn sample metaphors or the name of a teaching technique into recurring diagram labels, editorial titles or a fixed visual sequence. A useful visual belongs at the point where the learner needs to see the mechanism, regardless of how the surrounding narrative is phrased.

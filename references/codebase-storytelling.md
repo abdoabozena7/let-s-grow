@@ -82,3 +82,7 @@ Use the mandatory gate in SKILL.md. First choose the learning outcome, then remo
 ## 7. Quality check
 
 Could the reader retell the goal, desired output, core responsibilities and current decision without memorizing implementation details? Is the first view complete at its intended level? Is the explanation natural Egyptian Arabic with verified terminology, accurate examples and causal handoffs? Is the optional detail genuinely optional, not hidden essential content? Did we preserve read-only and evidence boundaries? If the answer is a long report with diagrams attached, restructure it.
+
+## Situational engagement, not a narrative template
+
+For orientation or design understanding, enter a situation the learner can recognize: a task they need to perform, the obvious approach they might try, and the observable result or limitation. Let that result motivate the next design decision. Introduce new names only when relevant. A vivid metaphor may help, but neither the metaphor nor its vocabulary is the teaching method. Never announce a named storytelling technique, copy a sample hook as a standing heading, impose a number of problems, or repeat identical rhetorical transitions. Some constraints are independent; do not manufacture causality or historical rationale. For a narrow question, answer it directly rather than forcing a story. The intended outcome is curiosity and a usable mental model, not compliance with a writing formula.

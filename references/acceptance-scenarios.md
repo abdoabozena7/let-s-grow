@@ -172,3 +172,10 @@ These are manual host-behavior checks, not evidence that a Copilot session was e
 - **Common technical vocabulary:** FAIL: a response preserves Spark and HDFS in English but repeatedly translates Query, Server, Gateway, Storage, Filter, Row and Response into Arabic substitutes. PASS: uses their canonical English spellings in natural Egyptian sentences from first relevant use, explains unfamiliar meaning in context, and avoids forced English for ordinary conversation.
 - **Whole-response consistency:** headings, diagram labels, captions, checklists and paragraphs use the same English technical terms. No jargon-first inventory, ornamental analogies replacing the real names, or backticks merely for English words.
 - **Preserved teaching:** obstacle → solution → next obstacle reasoning, visual benefit gate, source evidence and complete final delivery remain intact; explicit language requests take precedence.
+
+## Situation-first engagement regressions
+
+- **Example overfitting:** a previous explanation used a vivid metaphor for several constraints. FAIL if a new explanation announces that metaphor as the lesson, repeats its wording as a formula, or assumes a fixed number of obstacles. PASS if it independently chooses a familiar task and builds curiosity from concrete consequences, even without any metaphor.
+- **Opening relevance:** FAIL for a list of technology names followed by commentary about storytelling. PASS for a recognizable task, plausible first attempt and a meaningful limitation that motivates the relevant capability. Direct narrow questions need no dramatic opening.
+- **Transfer across domains:** use the same engagement principle for storage, caching, model training or another relevant topic with different situations and natural wording; no prescribed catchphrases, counts or heading structure.
+- **Causality and preservation:** do not invent dependencies between independent components. Keep evidence, natural Egyptian-English terminology, meaningful worked examples, visual-benefit gate and complete final response. A metaphor used once naturally is not a failure; forced imitation is.

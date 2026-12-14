@@ -247,3 +247,11 @@ This is an invented workshop example, not a description of any workplace algorit
 لو فيه شغلانة زي Paint ولا Kit بيغطيها، الخوارزمية مش المفروض تفضل تختار أدوات للأبد. لازم يبقى فيه قرار واضح لما مفيش أي اختيار بيقلل المطلوب. المثال هنا مش بيحدد الـFallback الحقيقي؛ في شرح كود فعلي ارجع للسلوك المؤكد قبل ما تقول بيحصل إيه.
 
 لاحظ إننا فهمنا الحركة الأساسية قبل أي شروط إضافية. لو الكود الحقيقي فيه minimum count أو quality gate، اشرح كل شرط بعد ما يبقى سبب وجوده مفهوم، وبيّن تأثيره على نفس الحالة أو حالة حدية صغيرة. ما تحذفش الشرط ولا ترميه وسط قائمة أرقام. Use the real algorithm, not this hypothetical rule, in source-grounded explanations.
+
+## Engagement examples — illustrate intent, not reusable wording
+
+Illustrative situation A (large dataset): the learner wants to analyze a day of events and might first try downloading the files locally. Explain the practical transfer/storage limitation, then why remote processing makes sense. Continue into the next verified design question. A vivid expression for those constraints is optional; it must not become a named lesson or repeated heading.
+
+Illustrative situation B (cache): the learner requests the same report twice. Show the repeated work, then what reusing the first result changes and why invalidation matters. This is a different opening, with different terminology and no prescribed number of problems.
+
+Anti-example: opening with all technology names, saying the lesson is a certain metaphorical story, and naming every section after that metaphor. This copies surface wording but misses the learner's situation. These examples are not text to reproduce. Adapt the underlying engagement principle to actual context and evidence.

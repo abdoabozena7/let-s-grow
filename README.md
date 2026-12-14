@@ -95,7 +95,7 @@ Current authoring contract: **v13**. The new reader supports connected `journey`
 
 ### v15 — comprehension before decoration
 
-The v15 teaching refinement favors a causal problem → solution → next problem story when the design genuinely has successive constraints. It applies a per-visual usefulness gate: simple verification procedures use Markdown checklists, independent items use ordinary lists, and diagrams reveal actual relationships or transformations. The v13 visual schema remains compatible; there is no new format requirement.
+The v15 teaching refinement starts from a familiar, concrete task and the learner’s plausible first attempt, then lets real consequences motivate design decisions. Example metaphors and hooks illustrate how to engage the learner; they are not reusable scripts, headings, mandatory problem counts or vocabulary. It applies a per-visual usefulness gate: simple verification procedures use Markdown checklists, independent items use ordinary lists, and diagrams reveal actual relationships or transformations. The v13 visual schema remains compatible; there is no new format requirement.
 
 ### Natural Egyptian-English engineering speech
 
