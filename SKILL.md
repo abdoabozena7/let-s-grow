@@ -6,6 +6,16 @@ description: >-
 
 # Study My Way — Codebase Storytelling + Exam Study
 
+## Final response delivery — mandatory in both modes
+
+The deliverable is the actual learner-facing explanation in the assistant's FINAL chat response, not an agent task-completion report. This applies even when the host runs an autonomous, multi-step task or shows progress messages separately.
+
+- Use tools, planning, subagents and scratch work for investigation only. Their output, progress messages, intermediate messages and tool results do not count as delivery. After investigation, write the requested teaching content directly in the final response: actual prose, source-backed examples, tables, calculations, and any relevant visual blocks.
+- For NASS-targeted teaching, the final response itself must contain the complete Markdown for the current requested scope, with literal fenced `nass-viz` JSON blocks interleaved where useful. The user must be able to copy that one response into the reader without retrieving earlier agent steps.
+- Do not end with a status-only message such as "Task completed", "الشرح جاهز فوق", "copy the explanation above", or a pointer to hidden work. Even if you already drafted or displayed the answer during investigation, deliver the actual answer again in the final response. Do not create a file or modify a workspace merely to deliver an explanation unless the user asks for that.
+- If a host output limit prevents the whole requested scope from fitting, deliver a substantial, self-contained teaching unit in the final response, explicitly identify what remains and continue from that point on request. Never report complete coverage when part is missing. Preserve the pacing and scope rules of the chosen mode; this is a delivery rule, not a requirement to make every lesson long.
+- Final check before returning: would a learner who can see ONLY the final response be able to read the requested teaching content and copy it into NASS when applicable? If not, put the missing explanation into the final response before ending the turn.
+
 ## Choose the correct mode before explaining
 
 - **Codebase Story Mode** is the default when the user is reading work/repository code, entering a new feature, asking how real files fit together, reviewing AI-generated implementation or debugging. The user is an **AI-first engineer**: explain the design and logic behind the code so they can think, critique and direct coding agents. **Do not turn this into an exam lesson, syntax tutorial, line-by-line walkthrough or forced quiz.**

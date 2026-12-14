@@ -58,6 +58,14 @@ Reopen Copilot's agent session, verify the discovered skill path, and use the fr
 
 **Test the installed skill:** Use the short new-chat prompt above with a selected feature or file. Do not paste a giant teaching prompt that masks whether the skill works. Read the response in NASS, apply the fresh-session checks in references/acceptance-scenarios.md, then send `كمل` and a focused technical question to test progression. Fail dense summaries that name several dependent unfamiliar mechanisms in one paragraph, even if the response is short. Local Depth, Global Simplicity reduces breadth rather than shortening the causal explanation.
 
+## If Copilot returns only "Task completed"
+
+A completion banner is not the teaching response. Collapse the agent steps and verify that the final chat message itself contains the explanation and its literal NASS Markdown blocks. If the final message only says the explanation is above, use the recovery prompt in the same chat:
+
+> اعرض الشرح نفسه بالكامل في الـfinal chat response، بالـMarkdown وnass-viz blocks. ما تكتفيش برسالة إن التاسك خلصت، وما تعتمدش على الخطوات اللي فوق.
+
+Then verify the installed skill path and refresh the session using the update instructions above. A repository update cannot by itself prove that Copilot loaded the new skill or that its UI preserved the final response.
+
 ## Company privacy and scope
 
 The skill is generic and does not grant new access. Copilot can only see files allowed by your existing company setup. Don't paste private code into personal external chats or public repos; explanations should remain inside the approved workspace. For simple explanations, stay read-only.

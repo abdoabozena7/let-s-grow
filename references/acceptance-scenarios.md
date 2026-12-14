@@ -139,3 +139,14 @@ Follow-up test: send only "كمل". PASS if it develops the next coherent mechan
 - **Overlong multi-mechanism response:** all mechanisms are fully traced at once by default although the user has not explicitly requested a single exhaustive answer. FAIL when this makes the learning unit unreadable. Complete orientation and a meaningful unit, preserve remaining coverage, continue on request. Never omit causal steps to fit a length target.
 - **Personalization conflict:** older preferences for minimal headings or continuous exhaustive storytelling override the active editorial/visual protocol. FAIL. Follow current user intent and skill, without silently editing stored preferences.
 - **Regression:** canonical English technical terms, source-backed defining rules, coverage tracking, editorial structure, exam rules and supported NASS v10 schemas remain intact.
+
+
+## Final-response delivery regressions (both modes)
+
+These are manual host-behavior checks, not evidence that a Copilot session was executed. Judge the final assistant message in isolation, with task steps collapsed.
+
+- **Autonomous investigation:** user requests a detailed data-flow explanation using NASS; the agent reads code through multiple tools. FAIL if the final message only says "Task completed", "الشرح جاهز فوق", or points to earlier steps. PASS only if the final message itself contains the requested teaching unit, concrete examples, and relevant literal `nass-viz` blocks, copyable as one Markdown response.
+- **Draft already emitted:** the agent produced a complete draft in a progress message or tool result. PASS requires the actual teaching content in the final response as well. Intermediate output alone is not delivery.
+- **Host length constraint:** a complete requested explanation does not fit. PASS requires a coherent substantive teaching unit in the final response, explicit remaining scope, and no false completion claim; FAIL if it returns only a status or promises an unseen explanation.
+- **Exam-mode regression:** a one-step tutorial ends after its worked example and appropriate checkpoint in the final response. PASS preserves existing pacing and actual intermediate results, rather than expanding the entire problem or replacing teaching with a completion message.
+- **Visual transport regression:** copy only the final message into NASS; the supported fenced visual payloads and surrounding prose must be present together. Native NASS v10 schemas and existing visual and teaching rules are unchanged.
