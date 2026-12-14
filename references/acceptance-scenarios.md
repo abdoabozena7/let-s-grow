@@ -194,3 +194,10 @@ These are manual host-behavior checks, not evidence that a Copilot session was e
 - **Ordered explanation:** a list of three learning questions or ordered steps is delivered as Markdown numbered items, not unchecked tasks or decorative cards. Genuine verification actions use checkboxes, and unrelated items use bullets. Explicit headings remain headings.
 - **Shared resources topology:** a many-to-one conceptual relationship uses actual short node labels and explicit valid edges and groups, when that visual helps. PASS if all nodes belong to exactly one group and the relationship meaning is explained. FAIL for invented links, unlabeled numeric circles, arbitrary markup, or a linear sequence falsely representing shared resources.
 - **Prerequisite and compatibility:** do not introduce unknown labels prematurely. Keep previous supported types, natural language, evidence boundaries and final-response delivery. An explicitly older reader receives its documented formats.
+
+## v16.1 transport regressions
+
+- Mixed tool logs followed by a complete final teaching unit: both boundary lines occur only in the final message, with no investigation log inside them. PASS if the reader can isolate the answer without dropping its visuals.
+- Log-only or completion-only clipboard: do not claim that a teaching answer exists. The reader preserves the original; request the actual final answer. A missing end marker is not proof of complete delivery.
+- Normal Markdown with an intentionally taught command or fenced code sample: preserve that content. Do not interpret example tool names as a reason to strip the lesson. Preserve existing visual and teaching rules.
+- A learning request with existing skill preferences does not require memory votes or execution of unrelated commands. Use authorized investigation only when necessary and deliver substantive teaching, not a transcript.

@@ -191,3 +191,7 @@ Markdown ordered lists express sequence, explanation and reading order; use `1.`
 ```
 
 For older readers, use the documented graph/flow/groups formats when appropriate. No schema changes to existing visual types.
+
+## v16.1 — clean transcript transport
+
+For the matching reader, surround the final teaching Markdown with standalone plain-text NASS_FINAL_BEGIN and NASS_FINAL_END lines. These markers belong only to the final answer and are not rendered in Reading mode. Do not include execution scaffolding inside them. The original copied content remains available; older Copilot final banners may be recognized by the reader, but ambiguous transcripts cannot reliably recover an answer that was never copied. Explicitly older readers continue to use ordinary Markdown without markers. Visual schemas are unchanged.

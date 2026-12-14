@@ -8,6 +8,15 @@ description: >-
 
 ## Final response delivery — mandatory in both modes
 
+### Clean final-answer transport (NASS v16.1)
+
+For NASS-targeted responses, put the actual complete learning unit in the final assistant message between the standalone plain-text lines `NASS_FINAL_BEGIN` and `NASS_FINAL_END` (no enclosing code fence, bold or heading formatting). Include each marker exactly once. Start the teaching Markdown immediately after the opening marker; finish the closing marker after the last teaching paragraph or visual. Do not put these markers in progress messages, tool calls or scratch work. This is a transport boundary, not a heading or branding; the v16.1 reader hides both lines in Reading mode. For explicitly older readers or non-NASS output, retain the existing final-response contract without markers.
+
+The final learning unit excludes skill installation output, tool invocation logs, terminal commands, tool results, intermediate status messages and memory votes unless the user explicitly needs a particular command or result as teaching evidence. Include relevant evidence in an understandable teaching example instead of dumping investigation transcripts. Do not call memory-voting tools merely to reinforce teaching preferences already in this skill. Read-only explanation does not require executing a program just to create an illustrative example; calculate small examples directly when feasible, use authorized read-only checks when evidence requires them, and distinguish illustrative inputs from observed results. Never suppress necessary source evidence or genuine worked outputs.
+
+Before returning, verify that the final assistant message itself includes the full answer and both boundary lines. A completion banner alone is not delivery. Preserve all previous prerequisite, scope, natural language, and visual-benefit rules.
+
+
 The deliverable is the actual learner-facing explanation in the assistant's FINAL chat response, not an agent task-completion report. This applies even when the host runs an autonomous, multi-step task or shows progress messages separately.
 
 - Use tools, planning, subagents and scratch work for investigation only. Their output, progress messages, intermediate messages and tool results do not count as delivery. After investigation, write the requested teaching content directly in the final response: actual prose, source-backed examples, tables, calculations, and any relevant visual blocks.
